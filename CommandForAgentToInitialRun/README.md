@@ -1,5 +1,9 @@
 # CommandForAgentToInitialRun
 
+## 当前任务 2026-12-07
+
+[小米 10S 的 Brotli 网页加载对照](2026-12-07_Unity_Web_Brotli_Xiaomi10S.md) 已准备，工作站回执待收。
+
 ## Latest owner report 2026-11-18
 
 2026-11-18 用户反馈：网络另一台机器上的 Codex 已跑过 Unity，暂未发现问题；作品集制作端 Codex 也已跑过，暂未发现问题。来源为用户本次转述，本地未重新运行。此反馈作为继续工作的可用基线；未指定 EXE/Web、具体提交、测试路线或作品集软件兼容性，不扩写为所有平台及所有细节最终验收。
@@ -8,7 +12,7 @@
 
 This folder contains dated actionable task sheets for Codex on the Unity workstation. Local chat resumes belong in the repository root as *_RESUME.md; art knowledge and lessons belong in TechnicalArt. A prepared task is not an implementation or acceptance report.
 
-## Current task 2026-11-15
+## Previous release task 2026-11-15
 
 Read [Attic baseline EndCard Windows and Web](2026-11-15_Unity_AtticBaseline_EndCard_Windows_Web.md). Status: **implemented; Editor and HTTPS gameplay passed; Windows package delivered, startup verified, gameplay pending manual verification**. Read the execution report appended to the task and the latest progress entry.
 
