@@ -1,5 +1,10 @@
 # The Lantern Keeper · Design Repository
 
+## Web playtest 2026-12-07
+
+The owner confirmed that the [Brotli test build](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) downloads and runs in Chrome on Xiaomi 10S. The [original Gzip build](https://psamead.github.io/TheLanternKeeper2D/) is available at the main URL. This phone check covers download and startup. See the [workstation and owner results](CommandForAgentToInitialRun/2026-12-07_Unity_Web_Brotli_Xiaomi10S.md#负责人实测-2026-12-07).
+
+
 Latest owner feedback (2026-11-18): Codex on the network Unity workstation and the portfolio workstation has run the work without problems so far. This is owner-reported feedback; the earlier release report retains its original validation limits. Continuation and knowledge-base guidance: [archive and learning index](ForAgent/PROJECT_ARCHIVE_AND_LEARNING.md).
 
 **English** | [简体中文](README.zh-CN.md)
@@ -11,7 +16,7 @@ The Unity project lives in a separate repository: <https://github.com/psamead/Th
 >
 > Most documents are written in Chinese. In-game text, titles and menus are English only.
 
-## Latest handoff 2026-11-15
+## Demo release 2026-11-15
 
 The Unity release is implemented and pushed through a469e41. Play the browser Demo at <https://psamead.github.io/TheLanternKeeper2D/>. Browser routes passed; the Windows package and EXE startup passed, while Windows gameplay and owner visual/audio acceptance remain pending. See [release report](ForDesignScreenshot/2026-11-15_AtticBaseline_EndCard_Release/after/Release_Report.md).
 

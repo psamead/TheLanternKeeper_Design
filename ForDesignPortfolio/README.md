@@ -1,5 +1,10 @@
 # The Lantern Keeper portfolio
 
+## 试玩链接更新 2026-12-07
+
+[手机 Brotli 测试版](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) · [原 Gzip 版](https://psamead.github.io/TheLanternKeeper2D/)。负责人已在小米 10S Chrome 上确认 Brotli 版可下载并运行。这是首版作品集导出之后的发布记录。
+
+
 ## 最新用户反馈 2026-11-18
 
 2026-11-18 用户反馈：网络另一台机器上的 Codex 已跑过 Unity，暂未发现问题；作品集制作端 Codex 也已跑过，暂未发现问题。来源为用户本次转述，本地未重新运行。此反馈作为继续工作的可用基线；未指定 EXE/Web、具体提交、测试路线或作品集软件兼容性，不扩写为所有平台及所有细节最终验收。

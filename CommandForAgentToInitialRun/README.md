@@ -2,7 +2,9 @@
 
 ## 当前任务 2026-12-07
 
-[小米 10S 的 Brotli 网页加载对照](2026-12-07_Unity_Web_Brotli_Xiaomi10S.md) 已准备，工作站回执待收。
+[小米 10S 的 Brotli 网页加载对照](2026-12-07_Unity_Web_Brotli_Xiaomi10S.md) 已构建并部署，桌面 Chrome 可交互启动通过。负责人已确认小米 10S Chrome 上 Brotli 版可下载并运行。
+
+[Gzip 对照](https://psamead.github.io/TheLanternKeeper2D/) · [Brotli 测试](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) · [共享报告与交付包](../DemoBuilds/2026-12-07_Web_Brotli_Xiaomi10S/README.md)
 
 ## Latest owner report 2026-11-18
 
@@ -16,9 +18,9 @@ This folder contains dated actionable task sheets for Codex on the Unity worksta
 
 Read [Attic baseline EndCard Windows and Web](2026-11-15_Unity_AtticBaseline_EndCard_Windows_Web.md). Status: **implemented; Editor and HTTPS gameplay passed; Windows package delivered, startup verified, gameplay pending manual verification**. Read the execution report appended to the task and the latest progress entry.
 
-The three changes are implemented in `6adac6ca9d5532c9f646defca38c94255e55070c`; Unity `main` is pushed through `a469e412e5867ac488aac5558f17682c4c582ffd`. Full Windows package is delivered and EXE startup passed; gameplay remains unverified because window capture timed out. The verified Web demo is https://psamead.github.io/TheLanternKeeper2D/ . Browser gameplay passed; subjective listening and owner acceptance remain pending.
+The three changes are implemented in `6adac6ca9d5532c9f646defca38c94255e55070c`; At the November release handoff, Unity `main` was pushed through `a469e412e5867ac488aac5558f17682c4c582ffd`. Full Windows package is delivered and EXE startup passed; gameplay remains unverified because window capture timed out. The verified Web demo is https://psamead.github.io/TheLanternKeeper2D/ . Browser gameplay passed; subjective listening and owner acceptance remain pending.
 
-The [previous follow-up](2026-11-15_Unity_Home_StoryGate_Attic_Audio_Followup.md) has no new execution report. Its pickup/story gate, ordered exploration, A4, page audio and safe attic requirements are carried into the current task as regression checks. Keep passing behavior; do not rerun old task sheets independently. The approved Home background stays as it is. The old EndCard Application.Quit behavior is superseded; Start Menu Quit is outside this change.
+The [previous follow-up](2026-11-15_Unity_Home_StoryGate_Attic_Audio_Followup.md) has no new execution report. Its pickup/story gate, ordered exploration, A4, page audio and safe attic requirements are carried into the November release task as regression checks. Keep passing behavior; do not rerun old task sheets independently. The approved Home background stays as it is. The old EndCard Application.Quit behavior is superseded; Start Menu Quit is outside this change.
 
 ## Earlier implemented baselines
 

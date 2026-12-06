@@ -4,6 +4,15 @@
 
 # handoff：《The Lantern Keeper》项目交接（v1.3，2026-11-08：Unity 改为 Core_Persistent + 叠加关卡，详见 ForAgent/Unity/UNITY_AGENTS.md）
 
+## 最新网页交接 2026-12-07
+
+负责人在小米 10S 的 Chrome 上打开 Brotli 测试版，确认下载成功并能运行。记录范围为该设备的下载与启动，启动耗时、触屏操作和完整流程未记录。
+
+[手机 Brotli 测试版](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) · [原 Gzip 版](https://psamead.github.io/TheLanternKeeper2D/)。Unity 工作站已交付 Brotli 对照构建，见[实施及验收记录](../../CommandForAgentToInitialRun/2026-12-07_Unity_Web_Brotli_Xiaomi10S.md)。Windows 和桌面 Web 的验证范围分别见 11-15 发布报告。
+
+
+[人读项目总览](../../purposal_story/守灯人_项目总览与文件说明_2026-12-07.docx)。
+
 ## 1. 项目速览
 
 - 游戏：《The Lantern Keeper》（中文工作名《守灯人》），2D 手绘横版解谜，布列塔尼海岸民俗题材。
@@ -42,7 +51,9 @@
 
 ## 4. Demo 范围（摘要，以 ForAgent/Design/DEMO_IMPLEMENTATION_PLAN.md 为准）
 
-2026-11-15 最新小修与交付：阁楼脚底基线提高至绿线；B5 无二次淡黑直接显示选项；EndCard 两个选项均回开始菜单。之后导出 Windows x64 完整包、push Unity，再尝试 Web/Pages。任务已准备，Unity/构建/部署均未执行；当前单见 `CommandForAgentToInitialRun/README.md`。
+2026-11-15 阁楼脚底基线、B5 与 EndCard 小修已实施并发布。Windows x64 完整包与 EXE 启动已验证，Windows 游戏内路线待验收。正式 Gzip 网页已通过 Chrome 路线验证。
+
+[Gzip 正式版](https://psamead.github.io/TheLanternKeeper2D/)与 [Brotli 测试版](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) 均通过桌面 Chrome 菜单启动及 Play 进入序章。小米 10S Chrome 上的 Brotli 下载与启动已通过负责人复核。 [回执](../../CommandForAgentToInitialRun/2026-12-07_Unity_Web_Brotli_Xiaomi10S.md)
 
 - Scene：`00_StartMenu` → `01_Home`（含故事版 A）→ `03_EndCard`（故事版 B）→ 回菜单。`02_Harbor` 保留给完整版，不进 Build Settings。
 - 唯一核心机制：按 E 在现在层 / 记忆层之间全屏切换（碰撞 Tilemap 开关 + 分层美术里的标志物 Sprite 显隐 + Global Light 2D 变色）。

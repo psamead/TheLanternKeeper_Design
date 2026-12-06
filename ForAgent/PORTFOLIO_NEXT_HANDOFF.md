@@ -1,5 +1,10 @@
 # The Lantern Keeper portfolio: next handoff
 
+## Web playtest 2026-12-07
+
+The owner confirmed that the [Brotli test build](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) downloads and runs in Chrome on Xiaomi 10S. For future portfolio updates, label this as a device-specific startup result. The [original Gzip build](https://psamead.github.io/TheLanternKeeper2D/) remains the primary demo link. This result postdates the v1 PDF.
+
+
 ## Owner update 2026-11-18
 
 The owner reports that Codex on both the network Unity workstation and the portfolio workstation has run the work without problems so far. This is owner-reported feedback, not a new local test or proof of every platform/source-format compatibility. Use the existing output as the continuation baseline; the earlier pending-review items below describe the limits of the original reports. Read `ForAgent/PROJECT_ARCHIVE_AND_LEARNING.md` before extending the project.

@@ -45,3 +45,5 @@ Unity / Codex 截图和录屏，以及用户标注截图。**每次任务一个�
 - `2026-11-15_AtticBaseline_EndCard_Release/`：阁楼基线、B5 直接显示选项、Quit 回菜单的用户反馈与发布证据；新结果见 `after/`。
 
 归档与查找总规则见 [资料与经验索引](../ForAgent/PROJECT_ARCHIVE_AND_LEARNING.md)。
+
+- 2026-12-07 的 Brotli 对照目录保存桌面启动截图与日志。小米 10S 的下载与启动结果来自负责人反馈，见[本轮回执](../CommandForAgentToInitialRun/2026-12-07_Unity_Web_Brotli_Xiaomi10S.md#负责人实测-2026-12-07)。

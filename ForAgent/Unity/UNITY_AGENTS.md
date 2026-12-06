@@ -13,11 +13,11 @@
 > Unity 项目：`TheLanternKeeper2D`（Unity 6000.3.24f1，已连 GitHub；输入用新 Input System）。SharedWorkFolder 路径：\\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder
 >
 >
-> **当前 Home 交接（2026-11-15）**：先读共享目录 `CommandForAgentToInitialRun/README.md` 与 `TechnicalArt/MENU_UNITY_PROGRESS.md` 最新条目。`a803050` 是上一轮实现基线；README 指向的 `2026-11-15_Unity_AtticBaseline_EndCard_Windows_Web.md` 是当前待执行新任务，不要重跑旧任务。当前 Home 背景已由用户确认正确，禁止按历史错版截图/录像回退或替换。报告需区分 Editor 自动输入、物理输入、独立构建和扬声器听测；未做的项目必须明示。
+> **当前 Unity 交接（2026-12-07）**：先读共享 `CommandForAgentToInitialRun/README.md` 与 `TechnicalArt/MENU_UNITY_PROGRESS.md`。11-15 阁楼、B5 与 EndCard 小修已发布（游戏提交 `6adac6ca`）。12-07 Brotli 网页对照已部署，两版均通过桌面 Chrome 启动，负责人已在小米 10S Chrome 验证下载与启动。当前 Home 背景按用户确认版本保留。报告按设备与测试范围记录证据。
 
 ## 固定规格
 
-- **2026-11-15 最新用户要求**：阁楼靴底基线提高至绿线，联动实体地板/落点/触发器；B5 保持当前画面直接显示选项，不再二次淡黑；EndCard 的 Back to Menu 和 Quit 均返回 00_StartMenu，开始菜单自己的 Quit 保留。随后导出并实跑完整 Windows 包、push Unity，再尝试 Web/Pages 真链接验证。新任务尚未执行。
+- **2026-11-15 发布规格**：阁楼靴底基线提高至绿线，联动实体地板、落点与窗触发器。B5 在当前画面直接显示选项。EndCard 的 Back to Menu 和 Quit 均返回 00_StartMenu，开始菜单自己的 Quit 保留。Windows EXE 已验证启动，游戏内路线待验收。原 Gzip 网页已通过 Chrome 路线验证。
 - Unity 6.3 LTS，URP 2D，Windows x64 优先交付；随后尝试 Web 构建与 GitHub Pages。游戏内文字只用英文。
 - 1920×1080，PPU 100，正交相机 Size 5.4；**不用** Pixel Perfect Camera。
 - 相机跟随用 **Cinemachine 3.1.7**（已安装）：Main Camera 挂 `CinemachineBrain`；每个场景一个 `CinemachineCamera`（Lens 正交 5.4）+ `CinemachinePositionComposer` + `CinemachineConfiner2D`。不要自己写跟随脚本。
@@ -27,7 +27,7 @@
 - **场景结构（11-08）**：`Core_Persistent` 常驻（Maela、Main Camera = 唯一 AudioListener、Cinemachine + Confiner2D、Global Light 2D、EventSystem、`GameState` / `AudioManager` / `LevelLoader` 单例）；关卡（`01_Home` …）叠加加载，只放关卡内容 + `LevelInfo` + `SpawnPoint` + `LevelBootstrap`。菜单、序章、EndCard 是普通场景。不要再用 DontDestroyOnLoad 带音频。
 - **Maela PSB 导入规则**：图层 ID / 名字 / 画布尺寸不能变；外框变大时按 Claude 准备的 patched meta（A 路）导入，跑 Tools ▸ Lantern Keeper ▸ **Check Maela Sprite Rects** 必须 PASS，再跑一次 **Realign Maela Sprites**；前后顺序只改 prefab 的 sortingOrder。
 - 操作：A/D 或方向键移动（默认跑），Shift 慢走，Space/W/Up 跳，T 拾灯，E 举灯/切换世界（规则见 DEMO_IMPLEMENTATION_PLAN 灯笼切换），Esc 回菜单。当前 Home 镜头参考值为 3.45、阁楼 3.4（2026-11-13 场景记录）；改动前先检查当前场景实际值。
-- Home 首次探索（2026-11-15 用户确认）：未持灯时只显示 Press T；拾灯并完整结束/跳过故事 A 后，才可记录第一探索区并按序解锁固定 Broken ladder、第二探索区与固定 Press E。首次有效 E 后保留两条提示直到铃声完整结束，再渐隐并关闭旧探索区，由独立完整梯传送区接手。具体实现和本轮复核以 `CommandForAgentToInitialRun/README.md` 指向的最新任务为准；此处是设计摘要。
+- Home 首次探索（2026-11-15 用户确认）：未持灯时只显示 Press T；拾灯并完整结束/跳过故事 A 后，才可记录第一探索区并按序解锁固定 Broken ladder、第二探索区与固定 Press E。首次有效 E 后保留两条提示直到铃声完整结束，再渐隐并关闭旧探索区，由独立完整梯传送区接手。具体实现与回归依据见 `TechnicalArt/MENU_UNITY_PROGRESS.md` 的 11-15 条目；此处是设计摘要。
 
 ## 范围
 - 只做 Demo（2026-11-07 缩小）：00_StartMenu → 序章（故事版 P）→ 01_Home（含故事版 A）→ 03_EndCard（故事版 B），4–6 分钟。`02_Harbor` 留给完整版，不进 Build Settings。

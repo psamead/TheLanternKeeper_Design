@@ -1,6 +1,11 @@
 # 守灯人：资料、归档与经验索引
 
-更新：2026-11-18。本页整理资料关系，不产生新的游戏需求或测试结果。
+## 网页发布记录 2026-12-07
+
+查阅[本轮工作站与负责人回执](../CommandForAgentToInitialRun/2026-12-07_Unity_Web_Brotli_Xiaomi10S.md)。案件证据分别归入 DemoBuilds 和 ForDesignScreenshot 下的同日期主题目录。复用压缩对照方法见[制作经验](../TechnicalArt/LESSONS_ART_PIPELINE.md)。
+
+
+更新：2026-12-07。本页整理资料关系，不产生新的游戏需求或测试结果。
 
 ## 先找当前事实
 
@@ -9,7 +14,7 @@
 | 新 Agent 如何接手 | [统一入口](README.md)、[工作准则](../AGENT_PROCESS_GUIDELINES.md) | 按任务继续阅读，不遍历执行全部历史任务 |
 | Demo 做到哪里、还做什么 | [Demo 方案](Design/DEMO_IMPLEMENTATION_PLAN.md)、[设计变更](Design/DESIGN_CHANGES.md) | 完整版故事方向不等于 Demo 待办 |
 | 当前资产用哪版 | [美术交接](Design/ART_HANDOFF.md)、[Home 知识库](../TechnicalArt/HOME_ART_KNOWLEDGE_BASE.md)、[故事版选图](../TechArtAsset/Storyboard/STORYBOARD_SELECTION.md) | 最新明确决定优先于旧提示词和旧录像 |
-| Unity 实施、构建和验证 | [任务索引](../CommandForAgentToInitialRun/README.md)、[实施进度](../TechnicalArt/MENU_UNITY_PROGRESS.md)、[发布报告](../ForDesignScreenshot/2026-11-15_AtticBaseline_EndCard_Release/after/Release_Report.md) | 准备、实施、测试和用户验收分开记录 |
+| Unity 实施、构建和验证 | [任务索引](../CommandForAgentToInitialRun/README.md)、[实施进度](../TechnicalArt/MENU_UNITY_PROGRESS.md)、[11-15 发布报告](../ForDesignScreenshot/2026-11-15_AtticBaseline_EndCard_Release/after/Release_Report.md)、[12-07 网页启动对照](../DemoBuilds/2026-12-07_Web_Brotli_Xiaomi10S/README.md) | 准备、实施、测试和用户验收分开记录 |
 | 作品集成品与下轮制作 | [交付入口](../ForDesignPortfolio/README.md)、[制作状态](PORTFOLIO_PRODUCTION_STATUS.md)、[后续交接](PORTFOLIO_NEXT_HANDOFF.md) | 首版 PDF 的证据早于后来的网页发布验证 |
 | 为什么这样做、下次如何复用 | [导入历史](CLAUDE_CONTEXT_2026-11-18.md)、[美术制作经验](../TechnicalArt/LESSONS_ART_PIPELINE.md)、[MJ 经验](MIDJOURNEY_PROJECT_LESSONS.md) | 历史理由和试验参数不能自动成为当前要求 |
 

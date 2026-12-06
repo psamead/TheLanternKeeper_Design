@@ -1,5 +1,12 @@
 # The Lantern Keeper（守灯人）· 设计仓库
 
+## 网页试玩 2026-12-07
+
+负责人在小米 10S 的 Chrome 上打开 Brotli 测试版，确认下载成功并能运行。记录范围为该设备的下载与启动，启动耗时、触屏操作和完整流程未记录。
+
+[手机 Brotli 测试版](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) · [原 Gzip 版](https://psamead.github.io/TheLanternKeeper2D/) · [工作站与负责人回执](CommandForAgentToInitialRun/2026-12-07_Unity_Web_Brotli_Xiaomi10S.md#负责人实测-2026-12-07)
+
+
 最新用户反馈（2026-11-18）：网络 Unity 工作站与作品集工作站的 Codex 均已跑过，暂未发现问题，作为后续接续基线；原发布报告保留当时的验证范围。后续接手及知识库维护见[资料与经验索引](ForAgent/PROJECT_ARCHIVE_AND_LEARNING.md)。
 
 [English](README.md) | **简体中文**
@@ -9,7 +16,7 @@ Unity 工程在另一个仓库：<https://github.com/psamead/TheLanternKeeper2D>
 
 > 本仓库**只读**：由 Psamead 维护和推送。拉取后请不要直接修改；有意见请告诉 Psamead / York。
 
-## 最新交接 2026-11-15
+## Demo 发布 2026-11-15
 
 Unity 发布已实施并推送至 a469e41；[网页试玩](https://psamead.github.io/TheLanternKeeper2D/) 的浏览器路线已通过。Windows 包和 EXE 启动通过，Windows 游戏内路线及用户视觉/声音验收仍待完成。详见 [发布报告](ForDesignScreenshot/2026-11-15_AtticBaseline_EndCard_Release/after/Release_Report.md)。
 

@@ -533,3 +533,31 @@ Editor verified Edit Mode, one clean StartMenu, zero runtime Player/GameState. B
 设计端复核 Unity 仓库 GitHub `main`：远端已推进至 `a469e412e5867ac488aac5558f17682c4c582ffd`，与 Unity 工作站归档的 `final_git_verification.txt` 一致；该提交只追加 README/Docs 发布记录，游戏构建来源仍为 `6adac6ca9d5532c9f646defca38c94255e55070c`。因此 Unity 已完成 Git push。
 
 作品集工作站已将 5 页 A3 横版 PDF、DesignCraft 原生文件、IDML、源素材包和页面预览写回共享目录。Unity HTTPS 网页路线及两个 EndCard 返回已通过浏览器报告；Windows EXE 只确认启动，游戏内路线因窗口捕获超时未能验证。两边的详细反馈分别见 `ForDesignScreenshot/2026-11-15_AtticBaseline_EndCard_Release/after/Release_Report.md` 与 `ForAgent/PORTFOLIO_PRODUCTION_STATUS.md`。用户实机验收仍待完成。
+
+
+## 2026-12-07 — 小米 10S 网页冷启动压缩对照
+
+正式 [Gzip 对照版](https://psamead.github.io/TheLanternKeeper2D/) 和独立 [Brotli 测试版](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) 均已发布并在桌面 Chrome 冷启动。点击 Play 后均进入序章。真机由负责人补测。
+
+| 项目 | 工作站回执 |
+|---|---|
+| 构建 | Unity 6000.3.24f1，WebGL IL2CPP Release，原五个场景，Brotli + Decompression Fallback。测试分支 codex/web-brotli-test，构建提交 8e9274486772ee6aafd95600bfe7ae011863b6a4。 |
+| 部署 | 同站根路径保留完整 Gzip 文件，brotli-test/ 为测试子目录。发布前后逐文件 SHA256 校验通过，旧版标签和 Release 资源已核对。[Actions 部署](https://github.com/psamead/TheLanternKeeper2D/actions/runs/47682408103)。 |
+| 桌面启动 | Chrome 158.0.8127.108，独立全新浏览器配置。Gzip 38.5 秒，Brotli 41.2 秒到首次采样可见菜单。首次 Gzip 因 Web.data.unityweb 的 SSL 传输错误停在 Loading，240 秒超时；表中列出重新冷启动后的结果。 |
+| 小米 10S | 工作站未接入该手机。负责人请用同机、同网、相当的冷缓存分别打开两个链接，记录 Chrome 版本、到菜单耗时及点击 Play 的结果；如失败请记录停滞进度或错误。 |
+
+| 核心文件字节数 | Gzip | Brotli |
+|---|---:|---:|
+| data | 113,314,885 | 102,144,727 |
+| wasm | 13,810,956 | 9,777,223 |
+| Build 核心文件合计 | 127,266,631 | 112,119,584 |
+
+完整构建报告、ZIP、下载量和哈希清单见 \\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder\DemoBuilds\2026-12-07_Web_Brotli_Xiaomi10S 。截图和桌面启动 JSON 见 \\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder\ForDesignScreenshot\2026-12-07_Web_Brotli_Xiaomi10S 。
+
+## 2026-12-07 负责人小米 10S 真机复核
+
+负责人在小米 10S 的 Chrome 上打开 Brotli 测试版，确认下载成功并能运行。记录范围为该设备的下载与启动，启动耗时、触屏操作和完整流程未记录。
+
+[手机 Brotli 测试版](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) · [原 Gzip 版](https://psamead.github.io/TheLanternKeeper2D/) · [任务回执](../CommandForAgentToInitialRun/2026-12-07_Unity_Web_Brotli_Xiaomi10S.md)
+
+Unity 仓库 README 与项目交接文档已推送，提交 41e8394。[GitHub 交接记录](https://github.com/psamead/TheLanternKeeper2D/blob/41e83940adbc6910ac22f6e993813077dd92e30b/Docs/PROJECT_HANDOFF.md#2026-12-07--xiaomi-10s-web-startup-trial)。

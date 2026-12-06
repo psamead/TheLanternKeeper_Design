@@ -1,5 +1,12 @@
 # Home 美术：本地对话接续
 
+## 最新网页验收 2026-12-07
+
+负责人在小米 10S 的 Chrome 上打开 Brotli 测试版，确认下载成功并能运行。记录范围为该设备的下载与启动，启动耗时、触屏操作和完整流程未记录。
+
+[手机 Brotli 测试版](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) · [原 Gzip 版](https://psamead.github.io/TheLanternKeeper2D/)。现有测试分支 codex/web-brotli-test，构建提交 8e92744。核心文件由 127.3 MB 降为 112.1 MB。工作站保留原 Gzip 根站和归档。详见[回执](CommandForAgentToInitialRun/2026-12-07_Unity_Web_Brotli_Xiaomi10S.md)。
+
+
 ## 最新反馈与继续工作 2026-11-18
 
 2026-11-18 用户反馈：网络另一台机器上的 Codex 已跑过 Unity，暂未发现问题；作品集制作端 Codex 也已跑过，暂未发现问题。来源为用户本次转述，本地未重新运行。此反馈作为继续工作的可用基线；未指定 EXE/Web、具体提交、测试路线或作品集软件兼容性，不扩写为所有平台及所有细节最终验收。
@@ -16,7 +23,7 @@
 
 ## 最新状态 2026-11-15 Unity 发布与作品集 v1 已回报
 
-Unity 工作站已实施阁楼基线、B5 直接显示选项、EndCard Quit 返回菜单三项修改；游戏提交 `6adac6ca9d5532c9f646defca38c94255e55070c` 已推送，Unity 仓库 `main` 当前远端/本地记录为 `a469e412e5867ac488aac5558f17682c4c582ffd`。Windows x64 完整包已交付且 ZIP 完整性通过；EXE 启动通过，但该工作站无法捕获窗口，故 Windows 内实际路线仍待用户验收。GitHub Pages 已部署并在 Chrome 完成菜单至 B5、两种返回、重开、跳过、阁楼操作和刷新路线。
+Unity 工作站已实施阁楼基线、B5 直接显示选项、EndCard Quit 返回菜单三项修改；游戏提交 `6adac6ca9d5532c9f646defca38c94255e55070c` 已推送，当时 Unity 仓库 `main` 远端/本地核对为 `a469e412e5867ac488aac5558f17682c4c582ffd`。Windows x64 完整包已交付且 ZIP 完整性通过；EXE 启动通过，但该工作站无法捕获窗口，故 Windows 内实际路线仍待用户验收。GitHub Pages 已部署并在 Chrome 完成菜单至 B5、两种返回、重开、跳过、阁楼操作和刷新路线。
 
 试玩地址：<https://psamead.github.io/TheLanternKeeper2D/>。部署记录：<https://github.com/psamead/TheLanternKeeper2D/actions/runs/43675728069>。完整报告见 `ForDesignScreenshot/2026-11-15_AtticBaseline_EndCard_Release/after/Release_Report.md`；本地包见 `DemoBuilds/2026-11-15_FinalDemo/`。尚待用户实机查看 Windows 与网页视觉/声音并验收。
 

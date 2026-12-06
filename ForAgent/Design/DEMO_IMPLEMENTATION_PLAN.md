@@ -1,10 +1,10 @@
 <!-- 2026-11-15 文档迁移：当前原件在 ForAgent/Design/DEMO_IMPLEMENTATION_PLAN.md；除可点击相对链接外，文内文件路径相对共享根目录。 -->
 
-<!-- 与 purposal_story/守灯人_Demo制作方案_v2.0.docx 同步内容；Markdown 与 Word 版本号各自递增。清单项用 ☐ / ☑ 标记进度。v1.0 在 deprecated/。 -->
+<!-- 与 purposal_story/守灯人_Demo制作方案_v2.1.docx 同步内容；Markdown 与 Word 版本号各自递增。清单项用 ☐ / ☑ 标记进度。v1.0 在 deprecated/。 -->
 
-# 《The Lantern Keeper》Demo 制作方案（v1.6，2026-11-15：阁楼与结尾小修及构建待执行）
+# 《The Lantern Keeper》Demo 制作方案（v1.7，2026-12-07 网页发布与手机实测）
 
-本轮用户已认可昨晚录像整体效果。当前任务为阁楼脚底基线抬到绿线、B5 直接出选项、EndCard 两个选项均回开始菜单；随后交付 Windows x64 完整包、push Unity 并尝试 Web/Pages。任务已准备，Unity 与构建发布尚未执行；详见 §4.4 和 CommandForAgentToInitialRun/README.md。以下保留历次范围与实现规格。
+11-15 阁楼、B5 和 EndCard 小修已交付。Windows 完整包启动通过，游戏内路线待验收。Gzip 网页正式版已通过桌面 Chrome 路线验证。12-07 Brotli 对照已部署，桌面菜单和 Play 通过，负责人已在小米 10S Chrome 确认可下载并运行。详见 [任务索引](../../CommandForAgentToInitialRun/README.md)。
 
 > **2026-11-07 范围再缩小**（DESIGN_CHANGES）：只做第一章的开头——奶奶家 + 阁楼（新手村），用两段故事版（插图慢推镜头 + 英文字幕）讲清灯笼的来历、引出后面的故事，然后 To be continued。**码头（02_Harbor）、老佩尔、记忆贝壳移到完整版。** 目标：4–6 分钟、能从头玩到尾。
 >
@@ -58,7 +58,7 @@
 
 ### 4.1 Home 首次探索与阁楼路线（2026-11-15 用户确认）
 
-本节记录用户最新确认的目标流程。Unity `a803050` 是上一轮实现基线；用户随后指出需要再次核对/修正，本节不能视为已通过。该要求现并入 §4.4 最新任务的回归核对，当前执行入口见 `CommandForAgentToInitialRun/README.md`。
+本节记录 11-15 用户确认的目标流程。Unity `a803050` 为较早实现基线，§4.4 发布前已回归门槛和路线。证据见 `TechnicalArt/MENU_UNITY_PROGRESS.md`。
 
 | 阶段 | 玩家行为 | 反馈与门槛 |
 |---|---|---|
@@ -85,7 +85,7 @@ E 是“使用灯笼”的动作；T 是“拾取灯笼”的动作。提示必�
 
 ### 4.3 当前执行状态
 
-上一轮 `a803050` 有 Editor 路线和边界报告；此前 follow-up 没有新执行回报。用户最新认可昨晚录像整体效果，并提出 §4.4 三项小修和构建发布要求；门槛、A4、声音与安全并入最新任务的回归核对。新单已准备，Unity/Windows/Web/Pages 尚未执行。当前 Home 背景正确；扬声器听感、实体键鼠与独立构建分别记录。
+`a803050` 有早期 Editor 路线和边界报告。§4.4 发布已完成小修与回归。Windows 游戏内路线和扬声器听感保留各自的验收状态。
 
 ### 4.4 最新录屏小修与交付 2026-11-15
 
@@ -93,16 +93,16 @@ E 是“使用灯笼”的动作；T 是“拾取灯笼”的动作。提示必�
 
 用户认可昨晚录屏版本整体效果，并提出三项小修：阁楼人物脚底行走基线提高至绿线；故事 B5 结束时直接在当前画面显示选项，不再淡黑再重新显示 B5；EndCard 的 Quit 同样返回开始菜单。之后由 Unity 工作站导出完整 Windows x64 可运行包，定向提交并 push Unity 仓库，再尝试 Web 构建及 GitHub Pages 网页试玩。
 
-当前执行入口为 `CommandForAgentToInitialRun/2026-11-15_Unity_AtticBaseline_EndCard_Windows_Web.md`。本地已准备任务与三张用户图，未在 Unity 实施、未导出 EXE、未部署网页。`a803050` 是已知上一轮游戏实现基线；`122e013` 仅更新 Unity 文档链接。用户认可录像整体效果，不等同于此前全部边界、扬声器或独立构建已通过。此前 follow-up 未有新执行报告，其门槛、A4、音频与安全条目并入新单的回归核对，已符合的项目保留。当前 Home 背景继续沿用用户确认版本。
+11-15 小修已在 Unity `6adac6ca` 实施。工作站确认了 Editor 回归、Windows EXE 启动和 Gzip HTTPS 浏览器路线。详见 [11-15 发布回执](../../CommandForAgentToInitialRun/2026-11-15_Unity_AtticBaseline_EndCard_Windows_Web.md)。Home 背景继续沿用用户确认版本。
 
 | 项目 | 目标 | 状态 |
 |---|---|---|
-| 阁楼行走线 | 靴底提高至绿线，实体地板、安全落点及必要窗触发同步；楼下不随改 | 已确认，待 Unity |
-| B5 收尾 | 末页图、字幕、最终镜头保持，直接显示左侧选项，不二次淡黑或重播 B5；声音连续 | 已确认，待 Unity |
-| EndCard Quit | 保留标签，和 Back to Menu 一样返回开始菜单并重置；开始菜单自身 Quit 保留 | 已确认，待 Unity |
-| Windows x64 | 完整 EXE 依赖目录与 ZIP，实际启动并走通；交付 DemoBuilds | 待导出与实跑 |
-| Unity Git | 定向提交/push 并核对远端 hash | 待工作站执行 |
-| Web 与 Pages | Unity Web 构建、HTTP 本地运行、部署 Pages、真实 HTTPS 完整路线 | 待尝试，未上线 |
+| 阁楼行走线 | 靴底提高至绿线，实体地板、安全落点及必要窗触发同步；楼下不随改 | Editor 已验证 |
+| B5 收尾 | 末页图、字幕、最终镜头保持，直接显示左侧选项，不二次淡黑或重播 B5；声音连续 | Editor 与 HTTPS 已验证 |
+| EndCard Quit | 保留标签，和 Back to Menu 一样返回开始菜单并重置；开始菜单自身 Quit 保留 | Editor 与 HTTPS 已验证 |
+| Windows x64 | 完整 EXE 依赖目录与 ZIP，实际启动并走通；交付 DemoBuilds | 已交付，EXE 启动通过，游戏内路线待验收 |
+| Unity Git | 定向提交/push 并核对远端 hash | 已推送并核验 |
+| Web 与 Pages | Unity Web 构建、HTTP 本地运行、部署 Pages、真实 HTTPS 完整路线 | Gzip 已上线，桌面 HTTPS 路线通过 |
 
 范围仍是 Menu/P → Home/A/阁楼 → EndCard/B；本轮不新增奶奶立绘/对白/UI 等旧待办作为导出前置。用户认可昨晚录像整体效果，本轮修改后的结果仍待用户验收。截图见 `ForDesignScreenshot/2026-11-15_AtticBaseline_EndCard_Release/README.md`。可运行包与 Word QA 分别归档到 DemoBuilds/ 和 .story_document_qa/。
 
@@ -169,7 +169,7 @@ Unity 6.3 LTS · 2D URP · 1920×1080，PPU 100（角色 .psb 为 2× 源，PPU 
 ## 7. 实施清单
 
 ### 程序
-- ◐ 上一轮 `a803050` 已实施并有 Editor 报告；用户认可录像整体效果，§4.4 三项小修及 Windows/Web 交付任务待工作站执行，旧问题并入回归核对。
+- ☑ §4.4 三项小修已实施并通过 Editor 验证（`6adac6ca`）。
 - ☑ 11-15 首次摇铃第一版 `c7ba7f2` 与后续门槛修正 `a803050` 均已实施并 Editor 验证；EndCard 选项移位保留。第二轮未覆盖项（真实扬声器、物理键鼠、独立构建）见 `TechnicalArt/MENU_UNITY_PROGRESS.md`。
 - ☑ 建项目、Git；场景互相切换；开始菜单（11-05）
 - ☑ PlayerController + Cinemachine 跟随（Home 可玩房间，11-07）
@@ -181,7 +181,8 @@ Unity 6.3 LTS · 2D URP · 1920×1080，PPU 100（角色 .psb 为 2× 源，PPU 
 - ☑ Build Settings 去掉 02_Harbor（11-07）
 - ☑ 11-13 Home 修正：P/A/B 故事版遮罩、统一世界提示、镜头边界、B5 按钮缩放；梯子 v5 去除白边后由 `a803050` 接入并在路线录像中使用。素材最终美术接受仍待用户确认。
 - ~~试玩 2–3 人并修改~~（11-12 用户决定：不做）
-- ☐ 按 §4.4 小修后导出并实际运行 Windows x64 完整包；push Unity 后尝试 Web 构建与 Pages 真实 URL 验证
+- ◐ Windows x64 完整包已交付并验证 EXE 启动，游戏内路线待验收。Gzip Web/Pages 已发布并通过桌面 HTTPS 路线。
+- ☑ 12-07 Brotli Web 对照已发布并通过桌面启动，负责人在小米 10S Chrome 验证下载和启动通过。
 
 ### 美术（详见 ForAgent/Design/ART_HANDOFF.md）
 - ☑ 主角 Maela 定稿 + `.psb` + Idle（11-07）

@@ -1,25 +1,32 @@
 # 守灯人 Agent 统一入口
 
+## 最新验证 2026-12-07
+
+负责人在小米 10S 的 Chrome 上打开 Brotli 测试版，确认下载成功并能运行。记录范围为该设备的下载与启动，启动耗时、触屏操作和完整流程未记录。
+
+[手机 Brotli 测试版](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) · [原 Gzip 版](https://psamead.github.io/TheLanternKeeper2D/)。执行与归档见[任务单回执](../CommandForAgentToInitialRun/2026-12-07_Unity_Web_Brotli_Xiaomi10S.md)。
+
+
 ## 最新反馈与接手提醒 2026-11-18
 
 2026-11-18 用户反馈：网络另一台机器上的 Codex 已跑过 Unity，暂未发现问题；作品集制作端 Codex 也已跑过，暂未发现问题。来源为用户本次转述，本地未重新运行。此反馈作为继续工作的可用基线；未指定 EXE/Web、具体提交、测试路线或作品集软件兼容性，不扩写为所有平台及所有细节最终验收。
 
 后续接手与资料维护注意事项见 [资料与经验索引](PROJECT_ARCHIVE_AND_LEARNING.md)。下方保留先前制作和验证记录；其中待审阅说明应结合本次反馈阅读，不自动重开旧任务。
 
-更新：2026-11-18。这里按用途集中当前设计原件、Agent 规则与跨电脑交接。根目录只保留项目 README、本地接续与工作准则；从本入口按任务进入，避免扫描历史任务。
+更新：2026-12-07。这里按用途集中当前设计原件、Agent 规则与跨电脑交接。根目录只保留项目 README、本地接续与工作准则；从本入口按任务进入，避免扫描历史任务。
 
 | 当前工作 | 先读 | 写回位置 |
 |---|---|---|
 | 阅读已完成的作品集 | [`ForDesignPortfolio/README.md`](../ForDesignPortfolio/README.md) | PDF、预览、原生源及制作包在 `ForDesignPortfolio/` |
 | 更新作品集 | [Agent 制作规则](PORTFOLIO_PRODUCTION_AGENT.md) → [后续版本交接](PORTFOLIO_NEXT_HANDOFF.md) → [首轮原始交接](PORTFOLIO_PRODUCTION_HANDOFF.md) | 新版本另存于 `ForDesignPortfolio/`，回写 [制作状态](PORTFOLIO_PRODUCTION_STATUS.md) |
-| Unity 三项小修、Windows 导出与网页试玩 | [Unity 当前任务入口](../CommandForAgentToInitialRun/README.md) | Unity 工程与共享进度记录；运行包放 DemoBuilds |
+| Unity 发布与网页启动对照 | [Unity 当前任务入口](../CommandForAgentToInitialRun/README.md) | Unity 工程与共享进度记录；运行包放 DemoBuilds |
 | 本地设计、美术与反馈审阅 | [本地接续摘要](../HOME_ART_RESUME.md) → [工作准则](../AGENT_PROCESS_GUIDELINES.md) | 相关设计说明、TechnicalArt 与人读文档 |
 
 ## 项目定位与现状
 
-The Lantern Keeper／守灯人是布列塔尼民俗奇幻题材的手绘风格 2D 叙事解谜 Demo。核心体验是用灯笼照见过去，通过现在/记忆两层的差异找到阁楼通路。用户认可自己录制的整段视频整体效果，当前只交接阁楼基线、B5 直接出选项、EndCard Quit 回菜单三项小修，以及随后构建发布。
+The Lantern Keeper／守灯人是布列塔尼民俗奇幻题材的手绘风格 2D 叙事解谜 Demo。核心体验是用灯笼照见过去，通过现在/记忆两层的差异找到阁楼通路。用户认可自己录制的整段视频整体效果，11-15 发布包含阁楼基线、B5 直接出选项、EndCard Quit 回菜单三项小修。
 
-Unity 三项小修已实施；游戏提交 `6adac6ca9d5532c9f646defca38c94255e55070c` 和 Pages 工作流已推送，Unity `main` 当前为 `a469e412e5867ac488aac5558f17682c4c582ffd`。网页 Demo 已在 Chrome 实际走通主要路线；Windows 完整包和 EXE 启动已确认，但 Windows 游戏内路线仍待用户验收。作品集 5 页 v1 已生成并归档。详见 [Unity 发布进度](../TechnicalArt/MENU_UNITY_PROGRESS.md)、[发布实测](../ForDesignScreenshot/2026-11-15_AtticBaseline_EndCard_Release/after/Release_Report.md) 与 [作品集状态](PORTFOLIO_PRODUCTION_STATUS.md)。当前 Home 背景仍按用户确认版本保留。
+Unity 三项小修已实施；游戏提交 `6adac6ca9d5532c9f646defca38c94255e55070c` 和 Pages 工作流已推送，11-15 发布文档提交为 `a469e412e5867ac488aac5558f17682c4c582ffd`。网页 Demo 已在 Chrome 实际走通主要路线；Windows 完整包和 EXE 启动已确认，但 Windows 游戏内路线仍待用户验收。作品集 5 页 v1 已生成并归档。详见 [Unity 发布进度](../TechnicalArt/MENU_UNITY_PROGRESS.md)、[发布实测](../ForDesignScreenshot/2026-11-15_AtticBaseline_EndCard_Release/after/Release_Report.md) 与 [作品集状态](PORTFOLIO_PRODUCTION_STATUS.md)。当前 Home 背景仍按用户确认版本保留。
 
 ## 按需查资料
 

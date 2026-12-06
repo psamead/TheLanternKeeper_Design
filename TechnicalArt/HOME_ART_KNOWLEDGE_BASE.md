@@ -1,5 +1,14 @@
 # Home 美术知识库与交接补充
 
+## 网页发布与手机实测 2026-12-07
+
+负责人在小米 10S 的 Chrome 上打开 Brotli 测试版，确认下载成功并能运行。记录范围为该设备的下载与启动，启动耗时、触屏操作和完整流程未记录。
+
+[手机 Brotli 测试版](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) · [原 Gzip 版](https://psamead.github.io/TheLanternKeeper2D/)。本轮成品解压后的 data、wasm 和 framework 与 Gzip 对照一致。首屏文件少约 15.1 MB（11.9%），桌面单次成功计时为 Gzip 38.5 秒和 Brotli 41.2 秒。参考[执行与验收记录](../CommandForAgentToInitialRun/2026-12-07_Unity_Web_Brotli_Xiaomi10S.md)。
+
+
+[人读 Home 美术交接 v6](../TechnicalArt/守灯人_Home美术交接与经验_2026-12-07_v6.docx)。
+
 ## 最新用户反馈 2026-11-18
 
 2026-11-18 用户反馈：网络另一台机器上的 Codex 已跑过 Unity，暂未发现问题；作品集制作端 Codex 也已跑过，暂未发现问题。来源为用户本次转述，本地未重新运行。此反馈作为继续工作的可用基线；未指定 EXE/Web、具体提交、测试路线或作品集软件兼容性，不扩写为所有平台及所有细节最终验收。
