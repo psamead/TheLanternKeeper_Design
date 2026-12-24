@@ -1,0 +1,7 @@
+Application.dataPath=C:/Users/Administrator/Documents/UnityProject/TheLanternKeeper2D/Assets
+Play=False
+Compiling=False
+SceneCount=1
+00_StartMenu dirty=False
+PlayerController=0
+GameState=0

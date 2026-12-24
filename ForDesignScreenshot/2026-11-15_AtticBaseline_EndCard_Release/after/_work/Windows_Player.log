@@ -1,0 +1,36 @@
+Mono path[0] = 'C:/Users/Administrator/Documents/UnityProject/TheLanternKeeper2D/Builds/FinalDemoSource/Builds/FinalDemo/Windows/TheLanternKeeper2D_Data/Managed'
+Mono config path = 'C:/Users/Administrator/Documents/UnityProject/TheLanternKeeper2D/Builds/FinalDemoSource/Builds/FinalDemo/Windows/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.3.24f1 (4e7b9b5b6244)
+[Subsystems] Discovering subsystems at path C:/Users/Administrator/Documents/UnityProject/TheLanternKeeper2D/Builds/FinalDemoSource/Builds/FinalDemo/Windows/TheLanternKeeper2D_Data/UnitySubsystems
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 4090
+[D3D12 Device Filter] Driver Version: 32.0.15.6070
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 24142 MB
+[D3D12 Device Filter] Processor Count: 36
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4090 (ID=0x2684)
+    Vendor:          NVIDIA
+    VRAM:            24142 MB
+    App VRAM Budget: 23374 MB
+    Driver:          32.0.15.6070
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.179 seconds
+- Finished resetting the current domain, in  0.005 seconds
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+<RI> Initializing input.
+Using Windows.Gaming.Input
+Input System polling thread started.
+UnloadTime: 0.813600 ms

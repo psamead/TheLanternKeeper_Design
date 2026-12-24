@@ -1,0 +1,61 @@
+[
+  {
+    "path": "Assets/_Project/Scripts/EndCardController.cs",
+    "matches_commit": false,
+    "sha256": "a6717c71d3670312d28dcd8c413512ae36d50e1db4314dc2828079eb62329c5d",
+    "matches_commit_normalizing_crlf": true,
+    "archive_conversion": "CRLF checkout conversion"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Storyboard/StoryboardPlayer.cs",
+    "matches_commit": false,
+    "sha256": "8106e3feee0cee9a0a305c416733069626f251acbf8414627c0ae44978e5f663",
+    "matches_commit_normalizing_crlf": true,
+    "archive_conversion": "CRLF checkout conversion"
+  },
+  {
+    "path": "Assets/_Project/Scenes/01_Home.unity",
+    "matches_commit": false,
+    "sha256": "9be1770ce0573d00559051d96976ce02cd8e6c1713ffc03d5883f701abd4f208",
+    "matches_commit_normalizing_crlf": true,
+    "archive_conversion": "CRLF checkout conversion"
+  },
+  {
+    "path": "Assets/_Project/Scenes/03_EndCard.unity",
+    "matches_commit": false,
+    "sha256": "45e3db09fae1c81155d2686fe0a1c235457b509e6388f8f7a4bed9e02ae67210",
+    "matches_commit_normalizing_crlf": true,
+    "archive_conversion": "CRLF checkout conversion"
+  },
+  {
+    "path": "Assets/_Project/Fonts/Cinzel SDF Generated.asset",
+    "matches_commit": false,
+    "sha256": "8d82033fc1b696438082956a7e7ff1df0425f97ac07cc49dbcaae217bbbec51a",
+    "matches_commit_normalizing_crlf": false,
+    "archive_conversion": "none",
+    "generated_build_change": "TMP dynamic font cache cleared by m_ClearDynamicDataOnBuild=1; source font retained"
+  },
+  {
+    "path": "Assets/_Project/Fonts/Cormorant Garamond Italic SDF Persistent.asset",
+    "matches_commit": false,
+    "sha256": "aca70a83238f039143b2b64750ccfc3e2b5b6ecc18b0e4e3bb1118d5d2c55c20",
+    "matches_commit_normalizing_crlf": false,
+    "archive_conversion": "none",
+    "generated_build_change": "TMP dynamic font cache cleared by m_ClearDynamicDataOnBuild=1; source font retained"
+  },
+  {
+    "path": "Packages/manifest.json",
+    "matches_commit": false,
+    "sha256": "81571b6b07ca09053e1c91c7fc15347c567f723db3e7167ded9b9aa3c10138c9",
+    "matches_commit_normalizing_crlf": true,
+    "archive_conversion": "CRLF checkout conversion"
+  },
+  {
+    "path": "ProjectSettings/ProjectSettings.asset",
+    "matches_commit": false,
+    "sha256": "3a7f5145ce33b4b4c4756d12cd9f3003fb4b8644df7819dbf71af40d62506468",
+    "matches_commit_normalizing_crlf": false,
+    "archive_conversion": "none",
+    "generated_build_change": "Unity build preprocessing: Input System preloaded action asset and Standalone/WebGL batching defaults"
+  }
+]

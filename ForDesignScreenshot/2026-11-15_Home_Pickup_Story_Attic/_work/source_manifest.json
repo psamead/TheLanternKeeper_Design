@@ -1,0 +1,98 @@
+[
+  {
+    "Number": 1,
+    "File": "user_note_0421_01_start_without_lantern.png",
+    "Source": "codex-clipboard-1caa8f5f-1872-4918-b375-74d3b52e27cc.png",
+    "SourceLocalTime": "2026-11-15 04:21:14",
+    "Description": "未拾灯时的 Home",
+    "SHA256": "EB5901041CD80C24B665B54D35E31FC6AD457DCECA04D561FD3F0B25218C3D42"
+  },
+  {
+    "Number": 2,
+    "File": "user_note_0422_02_pickup_gate.png",
+    "Source": "codex-clipboard-58896b7c-7039-494d-bb8d-52f8ec3e4575.png",
+    "SourceLocalTime": "2026-11-15 04:22:43",
+    "Description": "未拾灯不应出现 Broken ladder 或 E",
+    "SHA256": "67133F81F6347E3DB553C6AD713A3180DA5352F12A06D8C27A8FB18545C82364"
+  },
+  {
+    "Number": 3,
+    "File": "user_note_0430_03_a1_music_rise.png",
+    "Source": "codex-clipboard-be06efdc-d8bf-4056-9a87-789c81556870.png",
+    "SourceLocalTime": "2026-11-15 04:30:14",
+    "Description": "A1 音乐由小升至正常",
+    "SHA256": "EFA6BABC4E9E35385FCCC90632B949209043C17A017E31D9D6B939814854785D"
+  },
+  {
+    "Number": 4,
+    "File": "user_note_0431_04_a2_normal_music.png",
+    "Source": "codex-clipboard-cf6cf224-09da-4fa5-a38a-e46b0ef1fe40.png",
+    "SourceLocalTime": "2026-11-15 04:31:53",
+    "Description": "A2 音乐保持正常",
+    "SHA256": "EACCBB94269E43BA5EC09D27590D7D4F9DCF41DBE72588F6BCAAD4A606286F9C"
+  },
+  {
+    "Number": 5,
+    "File": "user_note_0435_05_a3_waves_music_lower.png",
+    "Source": "codex-clipboard-fe93a9af-c9c0-4445-9d88-a75cd33210f0.png",
+    "SourceLocalTime": "2026-11-15 04:35:10",
+    "Description": "A3 音乐降低并有海浪",
+    "SHA256": "F03A3F231DBF9A584B359DAF02AF484F1BB1954691B216E890228436F8D85E4C"
+  },
+  {
+    "Number": 6,
+    "File": "user_note_0436_06_a4_no_waves.png",
+    "Source": "codex-clipboard-e2cc4b9b-8bee-4ac5-8f1d-3885b9b3e04c.png",
+    "SourceLocalTime": "2026-11-15 04:36:30",
+    "Description": "A4 去海浪，音乐维持 A3 大小",
+    "SHA256": "FA45F669596234A7382AFFCBD536F1915D4769F8BE542F92493C1E3BBC9DDFCD"
+  },
+  {
+    "Number": 7,
+    "File": "user_note_0437_07_a4_reappears.png",
+    "Source": "codex-clipboard-1f1f5c88-b577-41bb-9feb-a5247afbc52a.png",
+    "SourceLocalTime": "2026-11-15 04:37:47",
+    "Description": "A4 收尾无字幕又露出",
+    "SHA256": "4FE60EC10B9D01DC76F13632110D7DF1EF8B01D675D709D9D969EAAD448523B7"
+  },
+  {
+    "Number": 8,
+    "File": "user_note_0440_08_return_near_door.png",
+    "Source": "codex-clipboard-56851bb1-a8d4-485b-8426-1ad1e23090dc.png",
+    "SourceLocalTime": "2026-11-15 04:40:20",
+    "Description": "A 后女孩站在门边绿色标记",
+    "SHA256": "5B4A329608474EA0A8F978F9C89A0997982855718BF7EFF7CAA666E33EFC8594"
+  },
+  {
+    "Number": 9,
+    "File": "user_note_0441_09_hints_until_bell_ends.png",
+    "Source": "codex-clipboard-39b11ae2-27a5-424a-9a57-aeaa55e26dde.png",
+    "SourceLocalTime": "2026-11-15 04:41:34",
+    "Description": "已解锁两条悬停文字应留到铃声结束",
+    "SHA256": "D755A5A837FDCB582D855B85960BE2D85B501B3628D5DDA1420EB52ED7B0DC72"
+  },
+  {
+    "Number": 10,
+    "File": "user_note_0441_10_ladder_trigger_handoff.png",
+    "Source": "codex-clipboard-677945fd-6c84-4a27-b59f-ab8fb322d1d9.png",
+    "SourceLocalTime": "2026-11-15 04:41:57",
+    "Description": "完整梯出现后渐隐旧文字并停用探索区",
+    "SHA256": "6325C85105B985EA3301CE1F32B92B234AE6F68DD83500934156B2366BD954F1"
+  },
+  {
+    "Number": 11,
+    "File": "user_note_0451_11_attic_grounded_landing.png",
+    "Source": "codex-clipboard-591d7747-0f9f-42e1-9a76-eeccb3245f65.png",
+    "SourceLocalTime": "2026-11-15 04:51:12",
+    "Description": "阁楼落点为绿色标记，站稳不下落/掉回楼下",
+    "SHA256": "553DFE56468C023CC3D46D6829A97679B9D3DAD6076077E58434AE8DA544E99C"
+  },
+  {
+    "Number": 12,
+    "File": "user_note_0504_12_ending_wind.png",
+    "Source": "codex-clipboard-a1cc3cd7-f691-4651-b8ee-cb0fbb215d62.png",
+    "SourceLocalTime": "2026-11-15 05:04:34",
+    "Description": "结尾音乐正常并加入海风",
+    "SHA256": "ED29C877DBE17A8C707407D3EC72A4FA999050A21690FD58DCED00BB9FB16A87"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "runs": [
+    {
+      "id": 43675728069,
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/psamead/TheLanternKeeper2D/actions/runs/43675728069",
+      "head_sha": "1fb2df14a6c4ca316690375fc2449725c2c978f0"
+    }
+  ],
+  "release_url": "https://github.com/psamead/TheLanternKeeper2D/releases/tag/web-2026-11-15",
+  "asset_url": "https://github.com/psamead/TheLanternKeeper2D/releases/download/web-2026-11-15/web-pages.zip",
+  "pages": {
+    "url": "https://api.github.com/repos/psamead/TheLanternKeeper2D/pages",
+    "status": null,
+    "cname": null,
+    "custom_404": false,
+    "html_url": "https://psamead.github.io/TheLanternKeeper2D/",
+    "build_type": "workflow",
+    "source": {
+      "branch": "main",
+      "path": "/"
+    },
+    "public": true,
+    "protected_domain_state": null,
+    "pending_domain_unverified_at": null,
+    "https_enforced": true
+  }
+}

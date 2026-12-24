@@ -23,3 +23,7 @@ ForDesignScreenshot/_codex_capture/
 
 # 作品集临时制作缓存不上传；完整 Source 包通过 Git/LFS 同步
 ForDesignPortfolio/_work/
+
+# 仅在共享盘保留含设备及授权信息的 Unity 日志和自动化浏览器缓存
+ForDesignScreenshot/**/_work/*_build.log
+ForDesignScreenshot/**/_work/browser/.playwright-cli/

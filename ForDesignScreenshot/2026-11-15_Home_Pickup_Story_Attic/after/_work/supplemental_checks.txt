@@ -1,0 +1,2 @@
+Injected isolated state check: first=True sameFrameSecond=False unsupportedPlacement=False positionUnchanged=True
+Unsupported attic anchor: fade=1 controlsLocked=True playerStillDownstairs=True

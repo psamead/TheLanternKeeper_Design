@@ -1,0 +1,98 @@
+{
+  "url": "https://psamead.github.io/TheLanternKeeper2D/brotli-test/",
+  "chrome": "158.0.8127.108",
+  "profile": "new ephemeral Chrome profile and browser context",
+  "viewport": "1280x720",
+  "startedUTC": "2026-12-06T18:05:18.253Z",
+  "messages": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "<b>[App UI]</b> Unable to find an AppUISettings instance, creating a default one...\n",
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "responses": [
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/brotli-test/Build/Web.loader.js",
+      "status": 200,
+      "encoding": "gzip"
+    },
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/brotli-test/Build/Web.framework.js.unityweb",
+      "status": 200,
+      "encoding": null
+    },
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/brotli-test/Build/Web.wasm.unityweb",
+      "status": 200,
+      "encoding": null
+    },
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/brotli-test/Build/Web.data.unityweb",
+      "status": 200,
+      "encoding": null
+    }
+  ],
+  "downloads": {
+    "73648.2": {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/brotli-test/Build/Web.loader.js",
+      "received": 117894,
+      "finished": true
+    },
+    "73648.4": {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/brotli-test/Build/Web.framework.js.unityweb",
+      "received": 79740,
+      "finished": true
+    },
+    "73648.5": {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/brotli-test/Build/Web.wasm.unityweb",
+      "received": 9777223,
+      "finished": true
+    },
+    "73648.7": {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/brotli-test/Build/Web.data.unityweb",
+      "received": 102144727,
+      "finished": true
+    }
+  },
+  "loaderHiddenSeconds": 38.557859199999996,
+  "menuSeconds": 41.1808399,
+  "menuPatchDifference": {
+    "title": 18.0222534771058,
+    "buttons": 11.49948489010989
+  },
+  "playPatchDifference": 67.83381778402875,
+  "network": [
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/brotli-test/Build/Web.loader.js",
+      "body": 70887,
+      "transfer": 71187,
+      "ms": 551.0999999940395
+    },
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/brotli-test/Build/Web.framework.js.unityweb",
+      "body": 79740,
+      "transfer": 80040,
+      "ms": 346.60000002384186
+    },
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/brotli-test/Build/Web.wasm.unityweb",
+      "body": 9777223,
+      "transfer": 9777523,
+      "ms": 3800.5
+    },
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/brotli-test/Build/Web.data.unityweb",
+      "body": 102144727,
+      "transfer": 102145027,
+      "ms": 27753.09999999404
+    }
+  ],
+  "coldCoreBodyBytes": 112072577,
+  "coldCoreTransferBytes": 112073777,
+  "status": "menu responds to Play"
+}

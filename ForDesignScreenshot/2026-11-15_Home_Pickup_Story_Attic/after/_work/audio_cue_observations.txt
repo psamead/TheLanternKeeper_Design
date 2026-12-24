@@ -1,0 +1,39 @@
+Runtime page observations
+122.682 SB_LanternOrigin_A:0:True
+AudioManager clip=AMB_Prologue_SeaWind_loop_v1 playing=False volume=0.000 sample=0
+AudioManager clip=BGM_Prologue_ArMorDu_loop_v1 playing=True volume=0.600 sample=1743302
+AudioManager clip=AMB_Home_Interior_loop_v1 playing=True volume=0.180 sample=570124
+124.815 SB_LanternOrigin_A:1:True
+AudioManager clip=AMB_Prologue_SeaWind_loop_v1 playing=False volume=0.000 sample=0
+AudioManager clip=BGM_Prologue_ArMorDu_loop_v1 playing=True volume=0.600 sample=1839263
+AudioManager clip=AMB_Home_Interior_loop_v1 playing=True volume=0.180 sample=666086
+130.848 SB_LanternOrigin_A:2:True
+AudioManager clip=AMB_Story_Waves_loop_v1 playing=True volume=0.550 sample=60211
+AudioManager clip=BGM_Prologue_ArMorDu_loop_v1 playing=True volume=0.380 sample=2105510
+AudioManager clip=AMB_Home_Interior_loop_v1 playing=False volume=0.000 sample=0
+136.882 SB_LanternOrigin_A:3:True
+AudioManager clip=AMB_Story_Waves_loop_v1 playing=False volume=0.000 sample=0
+AudioManager clip=BGM_Prologue_ArMorDu_loop_v1 playing=True volume=0.380 sample=2371756
+AudioManager clip=AMB_Home_Interior_loop_v1 playing=False volume=0.000 sample=0
+143.082 SB_LanternOrigin_A:3:False
+AudioManager clip=AMB_Story_Waves_loop_v1 playing=False volume=0.000 sample=0
+AudioManager clip=BGM_Prologue_ArMorDu_loop_v1 playing=True volume=0.296 sample=2644588
+AudioManager clip=AMB_Home_Interior_loop_v1 playing=True volume=0.367 sample=31987
+174.048 SB_Ending_B:0:True
+StoryboardB_Player clip=AMB_Story_Wind_loop_v1 playing=True volume=0.400 sample=60211
+EndCardPrologueMusic clip=BGM_Prologue_ArMorDu_loop_v1 playing=True volume=0.600 sample=4008747
+180.082 SB_Ending_B:1:True
+StoryboardB_Player clip=AMB_Story_Wind_loop_v1 playing=True volume=0.400 sample=326457
+EndCardPrologueMusic clip=BGM_Prologue_ArMorDu_loop_v1 playing=True volume=0.600 sample=41393
+186.115 SB_Ending_B:2:True
+StoryboardB_Player clip=AMB_Story_Wind_loop_v1 playing=True volume=0.400 sample=591763
+EndCardPrologueMusic clip=BGM_Prologue_ArMorDu_loop_v1 playing=True volume=0.600 sample=306699
+192.148 SB_Ending_B:3:True
+StoryboardB_Player clip=AMB_Story_Wind_loop_v1 playing=True volume=0.400 sample=858009
+EndCardPrologueMusic clip=BGM_Prologue_ArMorDu_loop_v1 playing=True volume=0.600 sample=572945
+198.182 SB_Ending_B:4:True
+StoryboardB_Player clip=AMB_Story_Wind_loop_v1 playing=True volume=0.400 sample=1124255
+EndCardPrologueMusic clip=BGM_Prologue_ArMorDu_loop_v1 playing=True volume=0.600 sample=839192
+205.682 SB_Ending_B:4:False
+StoryboardB_Player clip=AMB_Story_Wind_loop_v1 playing=True volume=0.400 sample=1455417
+EndCardPrologueMusic clip=BGM_Prologue_ArMorDu_loop_v1 playing=True volume=0.600 sample=1170353

@@ -1,0 +1,76 @@
+{
+  "url": "https://psamead.github.io/TheLanternKeeper2D/",
+  "chrome": "158.0.8127.108",
+  "profile": "new ephemeral Chrome profile and browser context",
+  "viewport": "1280x720",
+  "startedUTC": "2026-12-06T17:25:49.892Z",
+  "messages": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "<b>[App UI]</b> Unable to find an AppUISettings instance, creating a default one...\n",
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "responses": [
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/Build/Web.loader.js",
+      "status": 200,
+      "encoding": "gzip"
+    },
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/Build/Web.framework.js.unityweb",
+      "status": 200,
+      "encoding": null
+    },
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/Build/Web.wasm.unityweb",
+      "status": 200,
+      "encoding": null
+    },
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/Build/Web.data.unityweb",
+      "status": 200,
+      "encoding": null
+    }
+  ],
+  "loaderHiddenSeconds": 40.689200099999994,
+  "menuSeconds": 43.373839999999994,
+  "menuPatchDifference": {
+    "title": 15.6867010470386,
+    "buttons": 10.423019688644688
+  },
+  "playPatchDifference": 64.54358493514611,
+  "network": [
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/Build/Web.loader.js",
+      "body": 16712,
+      "transfer": 17012,
+      "ms": 551.8999999761581
+    },
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/Build/Web.framework.js.unityweb",
+      "body": 92923,
+      "transfer": 93223,
+      "ms": 511.19999998807907
+    },
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/Build/Web.wasm.unityweb",
+      "body": 13810956,
+      "transfer": 13811256,
+      "ms": 5306.199999988079
+    },
+    {
+      "url": "https://psamead.github.io/TheLanternKeeper2D/Build/Web.data.unityweb",
+      "body": 113314885,
+      "transfer": 113315185,
+      "ms": 35330.40000000596
+    }
+  ],
+  "coldCoreBodyBytes": 127235476,
+  "coldCoreTransferBytes": 127236676,
+  "status": "menu responds to Play"
+}

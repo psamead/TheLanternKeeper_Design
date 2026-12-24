@@ -1,0 +1,1 @@
+PSD=C:\Users\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder\TechArtAsset\Scenes\Home\Props\_work\Lantern_MJ_v2_PS.psd\nPNG=C:\Users\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder\TechArtAsset\Scenes\Home\Props\Lantern_v3.png\nPNG size=1032x1875

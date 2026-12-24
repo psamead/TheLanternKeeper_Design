@@ -1,0 +1,76 @@
+{
+  "url": "http://127.0.0.1:64983/",
+  "chrome": "158.0.8127.108",
+  "profile": "new ephemeral Chrome profile and browser context",
+  "viewport": "1280x720",
+  "startedUTC": "2026-12-06T17:57:01.336Z",
+  "messages": [
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat",
+    "<b>[App UI]</b> Unable to find an AppUISettings instance, creating a default one...\n",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "responses": [
+    {
+      "url": "http://127.0.0.1:64983/Build/Web.loader.js",
+      "status": 200,
+      "encoding": null
+    },
+    {
+      "url": "http://127.0.0.1:64983/Build/Web.framework.js.unityweb",
+      "status": 200,
+      "encoding": null
+    },
+    {
+      "url": "http://127.0.0.1:64983/Build/Web.wasm.unityweb",
+      "status": 200,
+      "encoding": null
+    },
+    {
+      "url": "http://127.0.0.1:64983/Build/Web.data.unityweb",
+      "status": 200,
+      "encoding": null
+    }
+  ],
+  "loaderHiddenSeconds": 11.365083499999999,
+  "menuSeconds": 13.960730799999999,
+  "menuPatchDifference": {
+    "title": 20.42137834036568,
+    "buttons": 12.656192765567766
+  },
+  "playPatchDifference": 68.81865916549461,
+  "network": [
+    {
+      "url": "http://127.0.0.1:64983/Build/Web.loader.js",
+      "body": 117894,
+      "transfer": 118194,
+      "ms": 7.9000000059604645
+    },
+    {
+      "url": "http://127.0.0.1:64983/Build/Web.framework.js.unityweb",
+      "body": 79740,
+      "transfer": 80040,
+      "ms": 3.5
+    },
+    {
+      "url": "http://127.0.0.1:64983/Build/Web.wasm.unityweb",
+      "body": 9777223,
+      "transfer": 9777523,
+      "ms": 182.59999999403954
+    },
+    {
+      "url": "http://127.0.0.1:64983/Build/Web.data.unityweb",
+      "body": 102144727,
+      "transfer": 102145027,
+      "ms": 476.2000000178814
+    }
+  ],
+  "coldCoreBodyBytes": 112119584,
+  "coldCoreTransferBytes": 112120784,
+  "status": "menu responds to Play"
+}

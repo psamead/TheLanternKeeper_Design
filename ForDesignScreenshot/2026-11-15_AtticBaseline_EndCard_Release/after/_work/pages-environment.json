@@ -1,0 +1,34 @@
+[
+  {
+    "id": 7798352032,
+    "sha": "1fb2df14a6c4ca316690375fc2449725c2c978f0",
+    "environment": "github-pages",
+    "statuses": [
+      {
+        "state": "success",
+        "environment_url": "https://psamead.github.io/TheLanternKeeper2D/",
+        "log_url": "https://github.com/psamead/TheLanternKeeper2D/actions/runs/43675728069/job/132695338869"
+      },
+      {
+        "state": "in_progress",
+        "environment_url": "",
+        "log_url": "https://github.com/psamead/TheLanternKeeper2D/actions/runs/43675728069/job/132695338869"
+      },
+      {
+        "state": "queued",
+        "environment_url": "",
+        "log_url": "https://github.com/psamead/TheLanternKeeper2D/actions/runs/43675728069/job/132695338869"
+      },
+      {
+        "state": "queued",
+        "environment_url": "",
+        "log_url": "https://github.com/psamead/TheLanternKeeper2D/actions/runs/43675728069/job/132695338869"
+      },
+      {
+        "state": "waiting",
+        "environment_url": "",
+        "log_url": "https://github.com/psamead/TheLanternKeeper2D/actions/runs/43675728069/job/132695338869"
+      }
+    ]
+  }
+]

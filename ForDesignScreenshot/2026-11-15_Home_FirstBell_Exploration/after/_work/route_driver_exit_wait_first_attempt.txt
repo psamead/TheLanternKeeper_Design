@@ -1,0 +1,17 @@
+2026-11-15T03:59:14.2539471+08:00
+68.65 PASS Continuous route starts at normal menu
+68.65 Recorder started with audio: C:/Users/Administrator/Documents/UnityProject/TheLanternKeeper2D/_CodexCaptures/2026-11-15_Home_FirstBell_Exploration/FirstBell_ContinuousRoute
+100.52 PASS Route new Home stage=Unexplored
+100.95 PASS Route premature E rejected
+100.95 Screenshot 03_route_initial 1920x1080
+103.02 PASS Route discovery entry stage=Discovered
+105.05 Screenshot 04_route_discovery 1920x1080
+133.29 PASS Route A preserves first step only stage=Discovered
+133.72 PASS Route E still denied after A
+137.12 PASS Route actual movement into second zone stage=Inspected
+143.29 Screenshot 05_route_both_fixed_hints 1920x1080
+143.85 PASS Route bell control lock
+147.89 PASS Route first bell switches exactly once
+147.89 Screenshot 06_route_memory_ladder 1920x1080
+150.15 Screenshot 07_route_attic 1920x1080
+160.02 FAIL: Timeout walk to 7.3
