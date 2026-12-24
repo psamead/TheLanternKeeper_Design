@@ -1,5 +1,7 @@
 # 守灯人：资料、归档与经验索引
 
+**归档与接手 · 2026-12-24**　[迁移范围、现用地址和核验记录](NETWORK_HANDOFF.md)。跨机迁移时也要核对可编辑文件内部的图片链接，并保留作品集 PDF 与视频的相对位置。
+
 ## 网页发布记录 2026-12-07
 
 查阅[本轮工作站与负责人回执](../CommandForAgentToInitialRun/2026-12-07_Unity_Web_Brotli_Xiaomi10S.md)。案件证据分别归入 DemoBuilds 和 ForDesignScreenshot 下的同日期主题目录。复用压缩对照方法见[制作经验](../TechnicalArt/LESSONS_ART_PIPELINE.md)。

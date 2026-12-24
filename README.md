@@ -1,5 +1,7 @@
 # The Lantern Keeper · Design Repository
 
+**Working location · 2026-12-24**  The team now works from `TheLanternKeeper2D_Design` on HAOXI-RTX. See [workstation paths and handoff](ForAgent/NETWORK_HANDOFF.md). Repository links remain relative.
+
 ## Web playtest 2026-12-07
 
 The owner confirmed that the [Brotli test build](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) downloads and runs in Chrome on Xiaomi 10S. The [original Gzip build](https://psamead.github.io/TheLanternKeeper2D/) is available at the main URL. This phone check covers download and startup. See the [workstation and owner results](CommandForAgentToInitialRun/2026-12-07_Unity_Web_Brotli_Xiaomi10S.md#负责人实测-2026-12-07).

@@ -4,7 +4,7 @@
 **状态**　Brotli 构建与 HTTPS 部署完成。桌面菜单实测通过，负责人已确认小米 10S Chrome 可下载并运行。
 **用途与目标**　发布独立的 Brotli 对照网址，交负责人测试能否在小米 10S Chrome 首次进入可交互的开始菜单。
 **依据与输入**　沿用 11-15 发布报告对应的 Unity 游戏源、已有场景与资源。本轮接续已发布的 Web 版，11-15 执行单列作历史。
-**共享根目录**　`\\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder`。从 Unity 工程根目录的 AGENTS.md、共享 CommandForAgentToInitialRun/README.md 和共享 TechnicalArt/MENU_UNITY_PROGRESS.md 最新条目核对现场后，执行下列步骤。
+**共享根目录**　`\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design`。从 Unity 工程根目录的 AGENTS.md、共享 CommandForAgentToInitialRun/README.md 和共享 TechnicalArt/MENU_UNITY_PROGRESS.md 最新条目核对现场后，执行下列步骤。
 **改动范围与现场保护**　Web 测试分支的发布设置、必要的构建或部署脚本及独立测试产物。保留工作站未提交修改、正式 Gzip 网站和原 Release。输出放共享 `DemoBuilds/2026-12-07_Web_Brotli_Xiaomi10S/`。
 
 ## 执行步骤与验收
@@ -41,7 +41,7 @@
 | wasm | 13,810,956 | 9,777,223 |
 | Build 核心文件合计 | 127,266,631 | 112,119,584 |
 
-完整构建报告、ZIP、下载量和哈希清单见 \\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder\DemoBuilds\2026-12-07_Web_Brotli_Xiaomi10S 。截图和桌面启动 JSON 见 \\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder\ForDesignScreenshot\2026-12-07_Web_Brotli_Xiaomi10S 。
+完整构建报告、ZIP、下载量和哈希清单见 \\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design\DemoBuilds\2026-12-07_Web_Brotli_Xiaomi10S 。截图和桌面启动 JSON 见 \\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design\ForDesignScreenshot\2026-12-07_Web_Brotli_Xiaomi10S 。
 
 ## 负责人实测 2026-12-07
 

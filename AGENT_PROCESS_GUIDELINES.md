@@ -1,5 +1,7 @@
 # Agent 设计开发过程与准则
 
+**2026-12-24 工作目录更新**　[三机接手与回退](ForAgent/NETWORK_HANDOFF.md)列出当前共享位置。旧文中的 `SharedWorkFolder` 统一指迁移后的设计根目录。
+
 > 《The Lantern Keeper》· 项目 GameDev_SP_York_Design · 协作：Psamead · 参考 Animation_yichun《妖精丘陵》的同名文件
 
 ## 1. 过程记录

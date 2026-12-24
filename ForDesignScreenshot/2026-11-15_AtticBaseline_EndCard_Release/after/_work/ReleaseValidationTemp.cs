@@ -20,7 +20,7 @@ using Object = UnityEngine.Object;
 [InitializeOnLoad]
 public static class ReleaseValidationTemp
 {
-    public const string Output = @"\\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder\ForDesignScreenshot\2026-11-15_AtticBaseline_EndCard_Release\after";
+    public const string Output = @"\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design\ForDesignScreenshot\2026-11-15_AtticBaseline_EndCard_Release\after";
     static readonly Stack<IEnumerator> routines = new Stack<IEnumerator>();
     static RecorderController recorder;
     public static string Status = "Idle";

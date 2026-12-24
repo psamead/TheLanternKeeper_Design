@@ -37,8 +37,8 @@ Built an isolated `git archive` export of `6adac6ca9d5532c9f646defca38c94255e550
 
 Build preprocessing in the isolated export clears the two dynamic font caches (`m_ClearDynamicDataOnBuild=1`, with source-font references retained), adds Input System actions to preloaded assets, and serializes target batching defaults. These are generated Unity build changes, not imported workstation edits. The archived `build_source_check.json` records actual hashes; gameplay scripts/scenes and package manifest match the commit after normalizing Git's CRLF export conversion.
 
-- Complete player directory: `\\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder\DemoBuilds\2026-11-15_FinalDemo\Windows\`
-- ZIP: `\\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder\DemoBuilds\2026-11-15_FinalDemo\TheLanternKeeper2D_Windows_x64.zip`
+- Complete player directory: `\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design\DemoBuilds\2026-11-15_FinalDemo\Windows\`
+- ZIP: `\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design\DemoBuilds\2026-11-15_FinalDemo\TheLanternKeeper2D_Windows_x64.zip`
 - ZIP size: 153,525,239 bytes; directory: 370,664,586 bytes including BuildReport/source record. ZIP integrity passed for all 209 files, including EXE, matching data directory, UnityPlayer.dll and MonoBleedingEdge.
 - SHA256: `6cff576047ffed445aa1b3daf304c69c11e5c7ba2fb82681f1f10d20e57441d2`.
 - Extract the whole ZIP, then run `Windows/TheLanternKeeper2D.exe`; keep all neighboring runtime files together.
@@ -56,7 +56,7 @@ Supplemental Editor slow walk passed: Shift+D displacement .58835 over .75 secon
 
 Web build from the same isolated source commit succeeded: IL2CPP, non Development, 0 errors, 346 warnings, 9m47.415s build phase. The generated site contains five files totaling 127,268,811 bytes. The data file is 113,314,885 bytes, so the build is stored as a release asset rather than a Git blob. Gzip with Unity decompression fallback works without custom Content-Encoding; threads are disabled. The template uses relative Build paths and a responsive 16:9 canvas.
 
-- Shared unpacked site: `\\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder\DemoBuilds\2026-11-15_FinalDemo\Web\`
+- Shared unpacked site: `\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design\DemoBuilds\2026-11-15_FinalDemo\Web\`
 - Shared ZIP alongside it: `web-pages.zip`, 126,633,577 bytes, five files, ZIP CRC and copied-file hash verified.
 - SHA256: `d38f1053f570755b394e0fe3311c9afffdd0adf6f5b1df12e1c33fb2e4d48206`.
 - [Web build release](https://github.com/psamead/TheLanternKeeper2D/releases/tag/web-2026-11-15).

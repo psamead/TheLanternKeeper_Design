@@ -1,5 +1,7 @@
 # Portfolio production agent notes
 
+Use the [2026-12-24 network handoff](NETWORK_HANDOFF.md) for the live design root and the portfolio share check before editing.
+
 Updated 2026-11-15 after the first portfolio export. Read this file together with `PORTFOLIO_PRODUCTION_HANDOFF.md` for the original brief and `PORTFOLIO_NEXT_HANDOFF.md` before making a later version.
 
 ## Current deliverable

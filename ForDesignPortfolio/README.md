@@ -1,5 +1,7 @@
 # The Lantern Keeper portfolio
 
+**2026-12-24 作品集位置**　`\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design\ForDesignPortfolio`。源文件已重新关联。跨机打开前请看[访问与素材验证](../ForAgent/NETWORK_HANDOFF.md)。
+
 ## 试玩链接更新 2026-12-07
 
 [手机 Brotli 测试版](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) · [原 Gzip 版](https://psamead.github.io/TheLanternKeeper2D/)。负责人已在小米 10S Chrome 上确认 Brotli 版可下载并运行。这是首版作品集导出之后的发布记录。

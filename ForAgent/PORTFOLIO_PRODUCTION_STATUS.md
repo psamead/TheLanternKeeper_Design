@@ -1,5 +1,9 @@
 # 守灯人作品集制作状态
 
+## 2026-12-24 迁移检查
+
+设计电脑已核对 32 组原图与副本，更新 DesignCraft 的 21 处和 IDML 的 20 处引用。v1 PDF 与版面内容保留。MRTX 线程路径已更新，尚未在该机打开软件复核。详见[迁移记录与检查步骤](NETWORK_HANDOFF.md)。
+
 ## 最新用户反馈 2026-11-18
 
 2026-11-18 用户反馈：网络另一台机器上的 Codex 已跑过 Unity，暂未发现问题；作品集制作端 Codex 也已跑过，暂未发现问题。来源为用户本次转述，本地未重新运行。此反馈作为继续工作的可用基线；未指定 EXE/Web、具体提交、测试路线或作品集软件兼容性，不扩写为所有平台及所有细节最终验收。
@@ -29,7 +33,7 @@
 - IDML：同目录 `TheLanternKeeper_Portfolio.idml`，可供 InDesign 后续编辑；已在 DesignCraft 重新打开检查，未在 Adobe InDesign 实测。
 - 所用图像副本、游戏 OFL 字体/许可、8 份只读源码快照、原视频副本、图片来源/哈希清单、文本提取和验证 JSON 均在该 Source 版本目录。
 - 预览：`ForDesignPortfolio/Previews/TheLanternKeeper_Portfolio_2026-11-15_v1/page-01.png` 至 `page-05.png`，另有 overview.jpg。
-- 实际共享根目录：`\\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder`。
+- 迁移后的共享根目录（2026-12-24）：`\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design`。
 
 ### 图片与录像来源
 

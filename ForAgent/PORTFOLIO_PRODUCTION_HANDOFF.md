@@ -7,10 +7,10 @@
 共享根目录的已知 UNC 入口：
 
 ```text
-\\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder
+\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design
 ```
 
-本机对应目录是 `C:\Users\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder`。另一台电脑不要把这个 C 盘路径当作自己的本地路径。先验证 UNC 可读、`ForDesignPortfolio` 可写；映射盘可用，但制作记录写清实际共享根目录。网络不可达时报告具体原因，不从 GitHub 较旧发布版替代共享源文件。
+HAOXI-RTX 本机可用 `D:\GameDev_Design_Archive\TheLanternKeeper2D_Design`。作品集电脑请直接用上面的网络路径。先验证 UNC 可读、`ForDesignPortfolio` 可写；映射盘可用，但制作记录写清实际共享根目录。网络不可达时报告具体原因，不从 GitHub 较旧发布版替代共享源文件。
 
 先读本说明即可开始素材盘点和页序设计；细节按下文索引查阅。无需重新制作游戏、重跑旧 Unity 任务或重新生成一批美术。请读取你所在电脑适用的本地 Agent/技能说明，按实际可用软件完成制作，不假设这里的运行时路径或插件也安装在那里。
 

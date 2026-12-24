@@ -1,5 +1,7 @@
 # The Lantern Keeper portfolio: next handoff
 
+**2026-12-24**  Open `\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design\ForDesignPortfolio` on HAOXI-MRTX. Verify access using the [network handoff](NETWORK_HANDOFF.md) and keep the PDF next to `Source`.
+
 ## Web playtest 2026-12-07
 
 The owner confirmed that the [Brotli test build](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) downloads and runs in Chrome on Xiaomi 10S. For future portfolio updates, label this as a device-specific startup result. The [original Gzip build](https://psamead.github.io/TheLanternKeeper2D/) remains the primary demo link. This result postdates the v1 PDF.

@@ -10,7 +10,7 @@
 3. `SharedWorkFolder/TechnicalArt/HANDPAINTED_SPEC.md` — 分辨率、尺度、场景层级（§5）、导入设置（§6）、灰盒色块（§7）
 4. 改设定前：`SharedWorkFolder/ForAgent/Design/DESIGN_CHANGES.md`
 
-> Unity 项目：`TheLanternKeeper2D`（Unity 6000.3.24f1，已连 GitHub；输入用新 Input System）。SharedWorkFolder 路径：\\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder
+> Unity 项目：`TheLanternKeeper2D`（Unity 6000.3.24f1，已连 GitHub；输入用新 Input System）。设计根目录（2026-12-24） `\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design`。RTX 本机可使用 `D:\GameDev_Design_Archive\TheLanternKeeper2D_Design`。历史任务中的 SharedWorkFolder 表示此根目录，详见 ForAgent/NETWORK_HANDOFF.md。
 >
 >
 > **当前 Unity 交接（2026-12-07）**：先读共享 `CommandForAgentToInitialRun/README.md` 与 `TechnicalArt/MENU_UNITY_PROGRESS.md`。11-15 阁楼、B5 与 EndCard 小修已发布（游戏提交 `6adac6ca`）。12-07 Brotli 网页对照已部署，两版均通过桌面 Chrome 启动，负责人已在小米 10S Chrome 验证下载与启动。当前 Home 背景按用户确认版本保留。报告按设备与测试范围记录证据。
@@ -38,7 +38,7 @@
 - **录屏要求更新（2026-11-15）**：用户已有完整录像并确认整体正常，不强制另录一条重复整段流程。只验证本轮改动，按需保存相关截图/短片；Windows EXE 与 Web/Pages 新产物仍实际运行，不能由旧视频推断构建通过。总入口 `SharedWorkFolder/ForAgent/README.md`；作品集制作是另一台设计电脑的职责。
 
 - **运行包与文档检查另行存放（2026-11-15）**：Windows/Web 构建先在工程 Assets 外 `Builds/`，最终完整包与 ZIP 放共享 `DemoBuilds/2026-11-15_FinalDemo/`，不放截图目录，不提交二进制到设计或 Unity 源码主分支。Word 排版 PDF/PNG 放根目录 `.story_document_qa/`。新任务的构建交付路径优先于旧的“所有导出”截图规则。
-- **设计文件一律从局域网共享文件夹读取 / 拷贝（11-12 用户要求）**：`\\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder`。任务里写的 `SharedWorkFolder/...`、`TechArtAsset/...` 都指这里，它永远是最新的（比 GitHub 新）。**不要**从 GitHub 克隆、pull、fetch 或下载 raw 文件来取设计内容——GitHub 设计仓库只是给学生看的发布版，常常落后。共享文件夹连不上时停下来汇报，不要改用 GitHub。（Unity 项目自己的 Git / GitHub 照常用。）
+- **设计文件一律从局域网共享文件夹读取 / 拷贝（11-12 用户要求）**：`\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design`。任务里写的 `SharedWorkFolder/...`、`TechArtAsset/...` 都指这里，它永远是最新的（比 GitHub 新）。**不要**从 GitHub 克隆、pull、fetch 或下载 raw 文件来取设计内容——GitHub 设计仓库只是给学生看的发布版，常常落后。共享文件夹连不上时停下来汇报，不要改用 GitHub。（Unity 项目自己的 Git / GitHub 照常用。）
 - **录屏 / 截图文件的存放位置（11-11 用户要求，必须遵守）**：一律放 `SharedWorkFolder/ForDesignScreenshot/YYYY-MM-DD_主题/`（中间文件放同目录下 `_work/` 子文件夹）。**不要**存到 Videos、Desktop、Downloads、Temp 或其他任何地方——用户找不到。
   - 写共享文件夹失败时（例如 Unity Recorder 不能直接写 UNC 网络路径），改存 Unity 工程根目录的 `TheLanternKeeper2D/_CodexCaptures/YYYY-MM-DD_主题/`（在 `Assets/` 外面；`_CodexCaptures/` 要写进 Unity 的 `.gitignore`，不进 Git），然后自己复制到上面的共享位置。
   - 汇报时写出文件的完整最终路径；如果有文件留在 `_CodexCaptures/`，也要说明。

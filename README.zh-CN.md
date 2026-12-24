@@ -1,5 +1,7 @@
 # The Lantern Keeper（守灯人）· 设计仓库
 
+**2026-12-24 项目迁移**　设计与作品集现存放在 HAOXI-RTX 的 `TheLanternKeeper2D_Design`。请查阅[三台电脑的路径、验证与接手说明](ForAgent/NETWORK_HANDOFF.md)。
+
 ## 网页试玩 2026-12-07
 
 负责人在小米 10S 的 Chrome 上打开 Brotli 测试版，确认下载成功并能运行。记录范围为该设备的下载与启动，启动耗时、触屏操作和完整流程未记录。

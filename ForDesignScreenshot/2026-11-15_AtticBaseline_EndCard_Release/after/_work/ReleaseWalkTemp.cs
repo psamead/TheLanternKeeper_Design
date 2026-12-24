@@ -23,7 +23,7 @@ public static class ReleaseWalkTemp
         float dx=p.transform.position.x-x;
         bool ok=dx>.4f&&dx<.8f&&p.IsGrounded&&p.IsWalking;
         InputSystem.QueueStateEvent(Keyboard.current,new KeyboardState());
-        File.WriteAllText(@"\\haoxi-surfacep\Administrator\Documents\MyFlie\AsArtPortfolioTeaching\Game_York\SharedWorkFolder\ForDesignScreenshot\2026-11-15_AtticBaseline_EndCard_Release\after\slow_walk_checks.txt",(ok?"PASS":"FAIL")+" Shift+D dx="+dx+" grounded="+p.IsGrounded+" walking="+p.IsWalking+" y="+p.transform.position.y);
+        File.WriteAllText(@"\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design\ForDesignScreenshot\2026-11-15_AtticBaseline_EndCard_Release\after\slow_walk_checks.txt",(ok?"PASS":"FAIL")+" Shift+D dx="+dx+" grounded="+p.IsGrounded+" walking="+p.IsWalking+" y="+p.transform.position.y);
         step=-1;EditorApplication.isPlaying=false;
     }
 }

@@ -1,5 +1,9 @@
 # Home 美术：本地对话接续
 
+## 2026-12-24 迁移后接续
+
+从 `\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design` 读写。旧入口已在本机重定向。详见[项目迁移记录](ForAgent/NETWORK_HANDOFF.md)。本轮只迁移文件、归档素材和更新链接，原有验收范围不变。
+
 ## 最新网页验收 2026-12-07
 
 负责人在小米 10S 的 Chrome 上打开 Brotli 测试版，确认下载成功并能运行。记录范围为该设备的下载与启动，启动耗时、触屏操作和完整流程未记录。

@@ -1,8 +1,8 @@
 [
   {
     "key": "poster",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ART_ref\\POSTER_BG_v2.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\poster.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ART_ref\\POSTER_BG_v2.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\poster.png",
     "size": [
       1792,
       2688
@@ -11,8 +11,8 @@
   },
   {
     "key": "title",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Menu\\TITLE_FRAMED_v1.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\title.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Menu\\TITLE_FRAMED_v1.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\title.png",
     "size": [
       1470,
       897
@@ -21,8 +21,8 @@
   },
   {
     "key": "menu",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Menu\\MENU_v1_mock.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\menu.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Menu\\MENU_v1_mock.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\menu.png",
     "size": [
       1920,
       1080
@@ -31,8 +31,8 @@
   },
   {
     "key": "maela_concept",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ART_ref\\Maela_v1.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\maela_concept.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ART_ref\\Maela_v1.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\maela_concept.png",
     "size": [
       2688,
       1792
@@ -41,8 +41,8 @@
   },
   {
     "key": "maela_turn",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ART_ref\\Maela_v1_turnaround.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\maela_turn.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ART_ref\\Maela_v1_turnaround.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\maela_turn.png",
     "size": [
       4000,
       2000
@@ -51,8 +51,8 @@
   },
   {
     "key": "maela_game",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ART_ref\\MAELA_GAME_SIDE_v1.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\maela_game.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ART_ref\\MAELA_GAME_SIDE_v1.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\maela_game.png",
     "size": [
       1157,
       2490
@@ -61,8 +61,8 @@
   },
   {
     "key": "soazig",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ART_ref\\SOAZIG_REF_v1.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\soazig.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ART_ref\\SOAZIG_REF_v1.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\soazig.png",
     "size": [
       1024,
       1024
@@ -71,8 +71,8 @@
   },
   {
     "key": "home",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Scenes\\Home\\Present\\Home_Present_v3.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\home.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Scenes\\Home\\Present\\Home_Present_v3.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\home.png",
     "size": [
       2520,
       1080
@@ -81,8 +81,8 @@
   },
   {
     "key": "attic",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Scenes\\Home\\Attic\\_candidates\\Attic_PerspectiveRef_v3.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\attic.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Scenes\\Home\\Attic\\_candidates\\Attic_PerspectiveRef_v3.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\attic.png",
     "size": [
       2912,
       1632
@@ -91,8 +91,8 @@
   },
   {
     "key": "lantern",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Scenes\\Home\\Props\\Lantern_v4.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\lantern.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Scenes\\Home\\Props\\Lantern_v4.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\lantern.png",
     "size": [
       1032,
       1875
@@ -101,8 +101,8 @@
   },
   {
     "key": "ladder",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Scenes\\Home\\Props\\Ladder_Whole_v5.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\ladder.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Scenes\\Home\\Props\\Ladder_Whole_v5.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\ladder.png",
     "size": [
       1440,
       4200
@@ -111,8 +111,8 @@
   },
   {
     "key": "crate",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Scenes\\Home\\Props\\Crate_v1.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\crate.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Scenes\\Home\\Props\\Crate_v1.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\crate.png",
     "size": [
       520,
       440
@@ -121,8 +121,8 @@
   },
   {
     "key": "present",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignScreenshot\\2026-11-15_Home_Pickup_Story_Attic\\after\\01_before_pickup.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\present.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignScreenshot\\2026-11-15_Home_Pickup_Story_Attic\\after\\01_before_pickup.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\present.png",
     "size": [
       1920,
       1080
@@ -131,8 +131,8 @@
   },
   {
     "key": "hints",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignScreenshot\\2026-11-15_Home_Pickup_Story_Attic\\after\\03_fixed_hints.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\hints.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignScreenshot\\2026-11-15_Home_Pickup_Story_Attic\\after\\03_fixed_hints.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\hints.png",
     "size": [
       1920,
       1080
@@ -141,8 +141,8 @@
   },
   {
     "key": "attic_play",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignScreenshot\\2026-11-15_Home_Pickup_Story_Attic\\after\\04_attic_first_landing.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\attic_play.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignScreenshot\\2026-11-15_Home_Pickup_Story_Attic\\after\\04_attic_first_landing.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\attic_play.png",
     "size": [
       1920,
       1080
@@ -151,8 +151,8 @@
   },
   {
     "key": "endcard",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignScreenshot\\2026-11-15_Home_Pickup_Story_Attic\\after\\05_endcard_dwell.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\endcard.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignScreenshot\\2026-11-15_Home_Pickup_Story_Attic\\after\\05_endcard_dwell.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\endcard.png",
     "size": [
       1920,
       1080
@@ -161,8 +161,8 @@
   },
   {
     "key": "memory_old",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignScreenshot\\2026-11-13_Home_Visual_Notes\\after\\memory_ladder_v5.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\memory_old.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignScreenshot\\2026-11-13_Home_Visual_Notes\\after\\memory_ladder_v5.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\memory_old.png",
     "size": [
       1920,
       1080
@@ -171,8 +171,8 @@
   },
   {
     "key": "P1",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Storyboard\\Prologue\\SB_P1.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\P1.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Storyboard\\Prologue\\SB_P1.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\P1.png",
     "size": [
       2208,
       1242
@@ -181,8 +181,8 @@
   },
   {
     "key": "P2",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Storyboard\\Prologue\\SB_P2.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\P2.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Storyboard\\Prologue\\SB_P2.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\P2.png",
     "size": [
       2208,
       1242
@@ -191,8 +191,8 @@
   },
   {
     "key": "P3",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Storyboard\\Prologue\\SB_P3.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\P3.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Storyboard\\Prologue\\SB_P3.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\P3.png",
     "size": [
       2208,
       1242
@@ -201,8 +201,8 @@
   },
   {
     "key": "P4",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Storyboard\\Prologue\\SB_P4.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\P4.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Storyboard\\Prologue\\SB_P4.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\P4.png",
     "size": [
       2208,
       1242
@@ -211,8 +211,8 @@
   },
   {
     "key": "A1",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Storyboard\\LanternOrigin_A\\SB_A1.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\A1.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Storyboard\\LanternOrigin_A\\SB_A1.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\A1.png",
     "size": [
       2208,
       1242
@@ -221,8 +221,8 @@
   },
   {
     "key": "A2",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Storyboard\\LanternOrigin_A\\SB_A2.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\A2.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Storyboard\\LanternOrigin_A\\SB_A2.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\A2.png",
     "size": [
       2208,
       1242
@@ -231,8 +231,8 @@
   },
   {
     "key": "A3",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Storyboard\\LanternOrigin_A\\SB_A3.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\A3.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Storyboard\\LanternOrigin_A\\SB_A3.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\A3.png",
     "size": [
       2208,
       1242
@@ -241,8 +241,8 @@
   },
   {
     "key": "A4",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Storyboard\\LanternOrigin_A\\SB_A4.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\A4.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Storyboard\\LanternOrigin_A\\SB_A4.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\A4.png",
     "size": [
       2208,
       1242
@@ -251,8 +251,8 @@
   },
   {
     "key": "B1",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Storyboard\\Ending_B\\SB_B1.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\B1.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Storyboard\\Ending_B\\SB_B1.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\B1.png",
     "size": [
       2208,
       1242
@@ -261,8 +261,8 @@
   },
   {
     "key": "B2",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Storyboard\\Ending_B\\SB_B2.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\B2.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Storyboard\\Ending_B\\SB_B2.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\B2.png",
     "size": [
       2208,
       1242
@@ -271,8 +271,8 @@
   },
   {
     "key": "B3",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Storyboard\\Ending_B\\SB_B3.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\B3.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Storyboard\\Ending_B\\SB_B3.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\B3.png",
     "size": [
       2208,
       1242
@@ -281,8 +281,8 @@
   },
   {
     "key": "B4",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Storyboard\\Ending_B\\SB_B4.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\B4.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Storyboard\\Ending_B\\SB_B4.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\B4.png",
     "size": [
       2208,
       1242
@@ -291,8 +291,8 @@
   },
   {
     "key": "B5",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\TechArtAsset\\Storyboard\\Ending_B\\SB_B5.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\B5.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\TechArtAsset\\Storyboard\\Ending_B\\SB_B5.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\B5.png",
     "size": [
       2208,
       1242
@@ -301,8 +301,8 @@
   },
   {
     "key": "memory",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignScreenshot\\2026-11-15_Home_FirstBell_Exploration\\after\\06_route_memory_ladder.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\memory.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignScreenshot\\2026-11-15_Home_FirstBell_Exploration\\after\\06_route_memory_ladder.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\memory.png",
     "size": [
       1920,
       1080
@@ -311,8 +311,8 @@
   },
   {
     "key": "present_pair",
-    "source": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignScreenshot\\2026-11-15_Home_FirstBell_Exploration\\after\\05_route_both_fixed_hints.png",
-    "packaged": "\\\\haoxi-surfacep\\Administrator\\Documents\\MyFlie\\AsArtPortfolioTeaching\\Game_York\\SharedWorkFolder\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\present_pair.png",
+    "source": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignScreenshot\\2026-11-15_Home_FirstBell_Exploration\\after\\05_route_both_fixed_hints.png",
+    "packaged": "\\\\HAOXI-RTX\\d\\GameDev_Design_Archive\\TheLanternKeeper2D_Design\\ForDesignPortfolio\\Source\\TheLanternKeeper_Portfolio_2026-11-15_v1\\Links\\present_pair.png",
     "size": [
       1920,
       1080

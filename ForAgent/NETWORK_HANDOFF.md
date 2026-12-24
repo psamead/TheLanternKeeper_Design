@@ -1,0 +1,39 @@
+# 守灯人 · 三台电脑如何继续工作
+
+**2026-12-24 迁移完成。** 设计、美术、交接资料、作品集和发布包共用 HAOXI-RTX 上的同一个工作目录。即使父目录叫 Archive，后续开发也直接写这里。
+
+```text
+\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design
+```
+
+| 从哪里接手 | 打开位置 | 先读 |
+|---|---|---|
+| 设计电脑 HAOXI-SURFACEP | 上面的共享路径。旧线程里的 `Game_York\SharedWorkFolder` 仍通往这里 | [Agent 入口](README.md)、[工作准则](../AGENT_PROCESS_GUIDELINES.md)、[设计接续](../HOME_ART_RESUME.md) |
+| 作品集电脑 HAOXI-MRTX | `\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design\ForDesignPortfolio`。同时保留上一级设计目录以读取原画 | [作品集目录](../ForDesignPortfolio/README.md)、[下一版交接](PORTFOLIO_NEXT_HANDOFF.md) |
+| Unity 电脑 HAOXI-RTX | 本机 `D:\GameDev_Design_Archive\TheLanternKeeper2D_Design` | [任务索引](../CommandForAgentToInitialRun/README.md)、[Unity 进度](../TechnicalArt/MENU_UNITY_PROGRESS.md) |
+
+Unity 工程仍在 `\\HAOXI-RTX\UnityProject\TheLanternKeeper2D`。设计仓库与 Unity 仓库独立提交。旧任务中的 `SharedWorkFolder/...` 表示从新设计根目录开始的相对路径。保留课程资料、历史记录及原有网页地址。迁移没有改变游戏流程或验收状态。
+
+## 继续开发前
+
+1. 先读当前目录的 `AGENTS.md`。旧线程如果显示旧 UNC 地址，直接打开上面的新路径，重新载入项目。跨电脑请直接连 RTX，避免经设计电脑的兼容链接二次转发。
+2. 按用途进入设计或作品集目录。先核对最新状态和用户要求，保留已确认的 Home 背景。已交付的任务只用于查证。Brotli 版的手机验收限于小米 10S Chrome 下载与启动。
+3. 同一个设计仓库同时只让一台电脑做 Git 写操作。提交前检查别人正在编辑的文件。网络异常先暂停写入，记录机器、路径和错误，勿另建同名空目录或用 GitHub 较早版本覆盖共享文件。
+4. 作品集保留 PDF 和相邻的 `Source`。若排版软件提示丢图，先对照版本目录的 `asset_manifest.json` 和 `Links`。新版本另存并更新 [制作状态](PORTFOLIO_PRODUCTION_STATUS.md)。
+
+## 在作品集电脑复查
+
+在该电脑的原线程里运行以下 PowerShell，或让接手的 Agent 读取本页后运行。它检查入口、32 组图像及其哈希、PDF 与视频，并用独立临时文件验证写权限。成功后在制作状态里记录机器、时间与实际结果。要继续排版时再在所用软件中打开源文件，确认链接与字体。
+
+```powershell
+$root = '\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design'
+& (Join-Path $root 'ForAgent\Check-PortfolioShare.ps1')
+```
+
+## 迁移记录与回退
+
+- 从 HAOXI-SURFACEP 复制整个设计目录，含 `.git`、LFS、本地素材及未跟踪文件。切换前两端 5,779 个文件、9,371,395,384 字节逐个 SHA-256 相同，1,024 个子目录一致。随后提交了素材并更新引用。两份构建日志及三份浏览器缓存仅留在共享盘。
+- 已更新三台电脑上引用此目录的 Codex 项目路径记录，含本机 5 条设计线程和 MRTX 3 条作品集线程的工作目录。保留线程 ID、对话和工程分工。已从设计电脑验证旧入口与新路径指向同一仓库。侧栏可能暂存旧名称。
+- 32 组素材与清单相符。DesignCraft 21 处、IDML 20 处文件引用已改指 RTX，并逐项确认目标存在。PDF 和相对视频目标保留。仅在设计电脑完成文件检查，MRTX 上的实际应用会话、排版效果和写权限仍须由该机实测。
+- 迁移前设计提交为 `1498a48`，素材归档为 `7e0c0e1`，Unity 地址变更为 `32d0b39`。本次未推送。原始素材、旧日志与历史快照可能记录迁移前地址，先用本页定位。
+- 设计电脑 `Game_York\TLK_rollback_20261224` 保存迁移前的独立副本，仅用于恢复。`SharedWorkFolder` 是指向 RTX 的目录符号链接，删除其内部文件会影响共享原件。需要回退时先停止各端编辑，另存 RTX 新增内容和 Git 状态，核对差异后再切换入口。只修复断链时直接重新关联现有共享目录，勿用旧副本覆盖新成果。

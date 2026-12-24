@@ -1,5 +1,7 @@
 # CommandForAgentToInitialRun
 
+**2026-12-24 共享路径**　`\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design`。旧任务里 `SharedWorkFolder` 从这里算起。[迁移说明](../ForAgent/NETWORK_HANDOFF.md)不产生新 Unity 任务。
+
 ## 当前任务 2026-12-07
 
 [小米 10S 的 Brotli 网页加载对照](2026-12-07_Unity_Web_Brotli_Xiaomi10S.md) 已构建并部署，桌面 Chrome 可交互启动通过。负责人已确认小米 10S Chrome 上 Brotli 版可下载并运行。
