@@ -65,6 +65,6 @@ $root = '\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design'
 - 已更新三台电脑上引用此目录的 Codex 项目路径记录，含本机 5 条设计线程和 MRTX 3 条作品集线程的工作目录。保留线程 ID、对话和工程分工。已从设计电脑验证旧入口与新路径指向同一仓库。侧栏可能暂存旧名称。
 - 32 组素材与清单相符。DesignCraft 21 处、IDML 20 处文件引用已改指 RTX，并逐项确认目标存在。PDF 和相对视频目标保留。设计电脑运行检查脚本通过，包含通过共享路径在作品集目录读写和清除临时文件。随后 MRTX 完成了上方所列实测。原 IDML 的外链在 DesignCraft 导入时失效，现已另存 RTX 兼容副本。
 - 迁移前设计提交为 `1498a48`，素材归档为 `7e0c0e1`，Unity 地址变更为 `32d0b39`。2026-12-25 已推送并核对设计仓库至 `7cdbbf2`、Unity 仓库至 `32d0b39`。原始素材、旧日志与历史快照可能记录迁移前地址，先用本页定位。
-- **2026-12-25 回退原件已移至 HAOXI-RTX**。如需恢复，请打开 `\\HAOXI-RTX\d\GameDev_Design_Archive\_Backups\TheLanternKeeper2D_Design\Original_from_SURFACEP\TLK_rollback_20261224`。上一级备份区另有一份校验副本。两份各 5,779 个文件，均与迁移前 SHA-256 清单一致，位于同一块盘。设计电脑已移走回退原件。
+- **2026-12-25 回退原件已移至 HAOXI-RTX**。如需恢复，请打开 `\\HAOXI-RTX\d\GameDev_Design_Archive\_Backups\TheLanternKeeper2D_Design\Original_from_SURFACEP\TLK_rollback_20261224`。2026-12-25 已移除上一级备份区的重复校验副本。保留的原件含 5,779 个文件，迁移时已通过 SHA-256 校验，清理后复核了相对路径和文件大小。该快照与正式项目同盘。
 - 已从设计电脑通过 `SharedWorkFolder` 写入临时文件，在正式目录中读回核对后清除。`SharedWorkFolder` 是指向 RTX 的目录符号链接，删除其内部文件会影响共享原件。需要回退时先停止各端编辑，另存 RTX 新增内容和 Git 状态，核对差异后再切换入口。只修复断链时直接重新关联现有共享目录，勿用旧副本覆盖新成果。
 - 设计电脑本地的 `%LOCALAPPDATA%\TheLanternKeeper2D_Design\Migration-20261224` 保存迁移前哈希、复制记录、变更前后的项目路径表及 Unity 和知识库相关文档原件。若桌面应用仍显示旧入口，可重新打开项目并核对该表。无需替换会话数据库。
