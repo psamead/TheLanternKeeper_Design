@@ -2,12 +2,26 @@
 
 **归档与接手 · 2026-12-24**　[迁移范围、现用地址和核验记录](NETWORK_HANDOFF.md)。跨机迁移时也要核对可编辑文件内部的图片链接，并保留作品集 PDF 与视频的相对位置。
 
+## DesignCraft 作品集交接与格式验证
+
+**2026-12-25 确认**　继续排版时复制版本目录，首选 DesignCraft 原生 `.designcraft` 文件，向读者交付 PDF。保留 v1 原件，下一版另存。只有明确需要 Adobe 编辑或 INDD 交付时，才安排 InDesign 适配。当前无需为兼容性重做作品集。
+
+| 检查项 | 《守灯人》v1 的证据 | 下次交接怎么查 |
+|---|---|---|
+| 交互导航 | 首版归档 `b05ef7d` 的原生文件和 PDF 均有 25 个页内跳转及 1 个录像链接，首版 IDML 已缺这 26 项。 | 分别在原生文件、交付 PDF 和目标编辑软件中检查跳转目标。保留 PDF 与 `Source` 的相对位置，在交付环境试开录像。 |
+| 图片外链 | 原 IDML 的嵌入图可见，但 DesignCraft 导入时丢失网络路径前导斜杠。`fc15ee5` 的 RTX 兼容副本修正了 20 条图片路径，MRTX 重开后 20/20 可达。 | 查看外链面板并重开核验。图片能显示、路径可读、页面能跳转是三项独立检查。 |
+| 字体与版式 | 原版和迁移版都指定 `EB Garamond Regular`，随包字体哈希相同且内部名称匹配。DesignCraft 正常，InDesign 2024 报字体不可用。首版未在 InDesign 测试，原因未定。 | 需要 Adobe 交付时先查字体激活与替换，再逐页对照原 PDF 的换行、溢出、字体和导航。记录软件版本与实测结果。 |
+
+迁移前后比对时，先找最早的原生文件、交换文件和 PDF。本例两次 IDML 更改只涉及图片地址，不能把首版已缺的交互链接归因于迁移，也不能据此推断其他项目或版本的导出行为。
+
+[作品集与可编辑文件](../ForDesignPortfolio/README.md) · [MRTX 实测](PORTFOLIO_PRODUCTION_STATUS.md) · [英文制作规则](PORTFOLIO_PRODUCTION_AGENT.md)
+
 ## 网页发布记录 2026-12-07
 
 查阅[本轮工作站与负责人回执](../CommandForAgentToInitialRun/2026-12-07_Unity_Web_Brotli_Xiaomi10S.md)。案件证据分别归入 DemoBuilds 和 ForDesignScreenshot 下的同日期主题目录。复用压缩对照方法见[制作经验](../TechnicalArt/LESSONS_ART_PIPELINE.md)。
 
 
-更新：2026-12-07。本页整理资料关系，不产生新的游戏需求或测试结果。
+更新：2026-12-25。本页整理资料关系，不产生新的游戏需求或测试结果。
 
 ## 先找当前事实
 

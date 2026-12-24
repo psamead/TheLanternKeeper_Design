@@ -34,4 +34,8 @@ After edits, export a fresh PDF and individual PNG previews. Check page count an
 
 ## Tool fit
 
-DesignCraft gave the most reliable control for page layout, typography, image links, navigation, native save, IDML, and PDF. Use Photoshop only if a later version needs substantial raster cleanup or compositing. Use InDesign if a human editor needs its familiar native workflow; reopen the IDML and check font substitution, links, and page rendering before delivering an INDD/PDF pair.
+Use DesignCraft as the primary editor and deliver the PDF. Use Photoshop for raster cleanup and VectorCraft for vector assets when needed. Start InDesign adaptation only for an explicit Adobe editing or INDD delivery request. No separate repair task is open.
+
+The first archived v1 package (`b05ef7d`) already had 25 page links and one recording link in the native file and PDF, with none in IDML. The RTX fix restored 20 external image paths. It did not restore navigation. The packaged EB Garamond file and the requested Regular name were unchanged. The cause of the InDesign 2024 font warning remains unconfirmed.
+
+For any new interchange export, check image paths, fonts, page layout and interactive targets independently in the receiving application. Compare against the original PDF, save a copy, close and reopen it, then record the application version and any untested items in [production status](PORTFOLIO_PRODUCTION_STATUS.md).

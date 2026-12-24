@@ -4,7 +4,7 @@
 
 **2026-12-25 跨机审阅**　[Obsidian 项目索引](file://HAOXI-RTX/d/MyObsidian/NoteBookmark/TheLanternKeeper2D/Knowledge%20Base%20Index.md) · [Unity 工程交接](file://HAOXI-RTX/UnityProject/TheLanternKeeper2D/Docs/PROJECT_HANDOFF.md) · [工作站回执与进度](../TechnicalArt/MENU_UNITY_PROGRESS.md) · [作品集状态](PORTFOLIO_PRODUCTION_STATUS.md)。跨机连接失效时先查[网络交接](NETWORK_HANDOFF.md)。
 
-**2026-12-25 作品集电脑实测**　MRTX 直连 RTX 读写和 DesignCraft 保存重开均通过。继续编辑优先用原生文件。IDML 兼容副本、InDesign 字体限制与关机测试范围见[制作状态](PORTFOLIO_PRODUCTION_STATUS.md)。
+**2026-12-25 作品集电脑实测**　MRTX 直连 RTX 读写和 DesignCraft 保存重开均通过。编辑首选 DesignCraft，交付 PDF。仅在明确要求 Adobe 交付时处理 InDesign 适配。见[作品集交接与格式验证](PROJECT_ARCHIVE_AND_LEARNING.md#designcraft-作品集交接与格式验证)。IDML 兼容副本、InDesign 字体限制与关机测试范围见[制作状态](PORTFOLIO_PRODUCTION_STATUS.md)。
 
 ## 网页启动验证 2026-12-07
 

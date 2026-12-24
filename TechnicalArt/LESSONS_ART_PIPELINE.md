@@ -2,6 +2,10 @@
 
 > 每条都来自实际踩过的坑。以后做场景、NPC、其他项目时先查这里。格式参考《妖精丘陵》`TechnicalArt/LESSONS_SCENE_PIPELINE.md`。
 
+### 作品集跨软件交接 · 2026-12-25
+
+《守灯人》用 DesignCraft 编辑、PDF 交付。检查 IDML 时将图片外链、字体、版式与交互分别验收。首版 IDML 已缺少交互导航，迁移后修复的是 20 条图片外链。跨项目复用时先对照迁移前的导出物，记录实际使用的软件和版本。见[格式验证与接手方法](../ForAgent/PROJECT_ARCHIVE_AND_LEARNING.md#designcraft-作品集交接与格式验证)。
+
 ## 1. 出图（Midjourney / Google AI Studio）
 
 - **主角定稿**：第一轮挑最接近的一张做 **Vary (Subtle)**，比改 prompt 重跑稳。改 prompt（加“hood down / 冷灰背景”）反而会带来新问题（灯笼变成独立道具、出现假文字“11”）。

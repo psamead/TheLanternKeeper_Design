@@ -20,6 +20,10 @@ Updated 2026-11-15. This is a follow-on checklist for a later human or productio
 3. Read `ForAgent/PORTFOLIO_PRODUCTION_STATUS.md` for tools, asset sources, export checks, and current production facts.
 4. Duplicate the v1 package and edit the [DesignCraft source](../ForDesignPortfolio/Source/TheLanternKeeper_Portfolio_2026-11-15_v1/TheLanternKeeper_Portfolio.designcraft). Check the latest Unity progress before describing new gameplay or releases.
 
+## Editing decision · 2026-12-25
+
+Continue in DesignCraft and deliver a PDF. The compatibility findings below are reference notes. Only plan an InDesign conversion if an Adobe deliverable is requested. See [tool choice and checks](PORTFOLIO_PRODUCTION_AGENT.md#tool-fit).
+
 ## MRTX check · 2026-12-25
 
 DesignCraft saved and reopened a test copy directly on RTX. A cold start with Surface powered off remains untested. See the [workstation report](PORTFOLIO_PRODUCTION_STATUS.md).
