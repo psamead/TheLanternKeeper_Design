@@ -18,7 +18,13 @@ Updated 2026-11-15. This is a follow-on checklist for a later human or productio
 1. Read `ForDesignPortfolio/README.md` for the reader-facing contents and evidence boundaries.
 2. Read `ForAgent/PORTFOLIO_PRODUCTION_AGENT.md` before editing.
 3. Read `ForAgent/PORTFOLIO_PRODUCTION_STATUS.md` for tools, asset sources, export checks, and current production facts.
-4. Open the native file or IDML in `ForDesignPortfolio/Source/TheLanternKeeper_Portfolio_2026-11-15_v1/` and check the latest shared Unity progress before describing new gameplay or releases.
+4. Duplicate the v1 package and edit the [DesignCraft source](../ForDesignPortfolio/Source/TheLanternKeeper_Portfolio_2026-11-15_v1/TheLanternKeeper_Portfolio.designcraft). Check the latest Unity progress before describing new gameplay or releases.
+
+## MRTX check · 2026-12-25
+
+DesignCraft saved and reopened a test copy directly on RTX. A cold start with Surface powered off remains untested. See the [workstation report](PORTFOLIO_PRODUCTION_STATUS.md).
+
+For IDML interchange use the [RTX-linked copy](../ForDesignPortfolio/Source/TheLanternKeeper_Portfolio_2026-11-15_v1/TheLanternKeeper_Portfolio_RTX-linked.idml). All 20 external images resolved on MRTX. InDesign 2024 reported EB Garamond unavailable. Check font availability and reflow before export. Both IDML files lack interactive links. Use the native file and the original PDF to verify the 25 chapter links and the recording link.
 
 ## Information that can unlock v2
 

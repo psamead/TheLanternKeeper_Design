@@ -14,7 +14,9 @@ Updated 2026-11-15 after the first portfolio export. Read this file together wit
 
 ## Editing workflow
 
-The v1 was made in DesignCraft using its headless layout API. It contains five A3 landscape pages, Cinzel and EB Garamond from the supplied OFL font files, and Courier New for code. The IDML roundtrip was checked in DesignCraft; Adobe InDesign itself was not used or tested. There is no INDD file.
+The v1 was made in DesignCraft using its headless layout API. It contains five A3 landscape pages, Cinzel and EB Garamond from the supplied OFL font files, and Courier New for code. The original export used DesignCraft. There is no INDD file.
+
+On 2026-12-25 MRTX verified a DesignCraft save and reopen on RTX. Prefer the native source. For interchange, use `TheLanternKeeper_Portfolio_RTX-linked.idml` and review the [InDesign font and navigation findings](PORTFOLIO_NEXT_HANDOFF.md) before export.
 
 For edits, first duplicate the version directory and export a new version. Keep image references inside its `Links/` folder. `asset_manifest.json` records original shared paths, dimensions, and hashes. Use the bundled `Document Fonts/` and keep the accompanying licence files. Courier New is a locally installed Windows font and is not redistributed as a font file.
 

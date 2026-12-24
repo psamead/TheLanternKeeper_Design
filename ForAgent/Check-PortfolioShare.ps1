@@ -19,7 +19,7 @@ foreach ($asset in $manifest) {
 $report = Get-Content -LiteralPath (Join-Path $package 'export_validation.json') -Encoding UTF8 -Raw | ConvertFrom-Json
 $pdf = Join-Path $portfolio 'TheLanternKeeper_Portfolio_2026-11-15_v1.pdf'
 if ($report.pdf -ne $pdf -or (Get-Item -LiteralPath $pdf).Length -ne $report.bytes) { throw "Check PDF: $pdf" }
-$files = @((Join-Path $portfolio $report.external_links[0]),(Join-Path $package 'TheLanternKeeper_Portfolio.idml'),(Join-Path $package 'TheLanternKeeper_Portfolio.designcraft'))
+$files = @((Join-Path $portfolio $report.external_links[0]),(Join-Path $package 'TheLanternKeeper_Portfolio.idml'),(Join-Path $package 'TheLanternKeeper_Portfolio_RTX-linked.idml'),(Join-Path $package 'TheLanternKeeper_Portfolio.designcraft'))
 foreach ($path in $files) {
     if (-not ([IO.Path]::GetFullPath($path)).StartsWith(($portfolio + '\'), [StringComparison]::OrdinalIgnoreCase)) { throw "Outside portfolio: $path" }
     $stream = [IO.File]::OpenRead($path)

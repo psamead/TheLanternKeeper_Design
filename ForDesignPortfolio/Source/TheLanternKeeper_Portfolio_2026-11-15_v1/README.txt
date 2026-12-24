@@ -11,10 +11,13 @@ open the MP4 directly from Media/ or use a desktop PDF reader.
 
 EDITING
 TheLanternKeeper_Portfolio.designcraft is the native editable layout.
-TheLanternKeeper_Portfolio.idml is the editable interchange copy for InDesign.
-The IDML was reopened and inspected in DesignCraft, not in Adobe InDesign.
-No INDD has been generated. Text, graphics, flow diagram and hyperlinks remain
-editable. All placed assets are copied into Links/, with original sources and
+Keep TheLanternKeeper_Portfolio.idml as the original interchange export.
+For RTX use TheLanternKeeper_Portfolio_RTX-linked.idml. On 2026-12-25
+DesignCraft on MRTX resolved all 20 image paths in this copy. InDesign 2024
+opened both files but reported EB Garamond unavailable. Check type and layout
+before export. Neither IDML includes interactive navigation. Use the native
+file for interactive edits and check links against the PDF. No INDD was made.
+All placed assets are copied into Links/, with original sources and
 SHA256 records in asset_manifest.json. Game source files were not modified.
 
 TOOLS

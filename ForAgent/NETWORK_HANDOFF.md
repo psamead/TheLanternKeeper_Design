@@ -43,12 +43,19 @@ Unity 工程仍在 `\\HAOXI-RTX\UnityProject\TheLanternKeeper2D`。设计仓库�
 3. 同一个设计仓库同时只让一台电脑做 Git 写操作。提交前检查别人正在编辑的文件。网络异常先暂停写入，记录机器、路径和错误，勿另建同名空目录或用 GitHub 较早版本覆盖共享文件。
 4. 作品集保留 PDF 和相邻的 `Source`。若排版软件提示丢图，先对照版本目录的 `asset_manifest.json` 和 `Links`。新版本另存并更新 [制作状态](PORTFOLIO_PRODUCTION_STATUS.md)。
 
+## 作品集电脑实测 · 2026-12-25
+
+HAOXI-MRTX 已直接在 RTX 的设计根目录和作品集目录完成读写、读回与清理。DesignCraft 用临时副本验证了修改、保存及重开，Unity 目录仅读取。两项共享检查均通过。详见[实测记录与软件限制](PORTFOLIO_PRODUCTION_STATUS.md)（`fc15ee5`）。
+
+旧快捷方式及部分 Codex 权限记录仍有 Surface 路径。继续工作请从上表的 RTX 路径进入。Surface 关机后的冷启动尚未实测。复查时可在 Surface 已关机的情况下重新打开 MRTX 原项目和线程，确认当前目录、运行以下两项检查，并用 DesignCraft 临时副本验证保存和重开。只清除测试副本，保留 v1 原件。若启动报错，记录失败步骤和具体路径。
+
 ## 在作品集电脑复查
 
 在该电脑的原线程里运行以下 PowerShell，或让接手的 Agent 读取本页后运行。它检查入口、32 组图像及其哈希、PDF 与视频，并用独立临时文件验证写权限。成功后在制作状态里记录机器、时间与实际结果。要继续排版时再在所用软件中打开源文件，确认链接与字体。
 
 ```powershell
 $root = '\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design'
+& (Join-Path $root 'ForAgent\Check-ProjectLinks.ps1')
 & (Join-Path $root 'ForAgent\Check-PortfolioShare.ps1')
 ```
 
@@ -56,7 +63,7 @@ $root = '\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design'
 
 - 从 HAOXI-SURFACEP 复制整个设计目录，含 `.git`、LFS、本地素材及未跟踪文件。切换前两端 5,779 个文件、9,371,395,384 字节逐个 SHA-256 相同，1,024 个子目录一致。随后提交了素材并更新引用。两份构建日志及三份浏览器缓存仅留在共享盘。
 - 已更新三台电脑上引用此目录的 Codex 项目路径记录，含本机 5 条设计线程和 MRTX 3 条作品集线程的工作目录。保留线程 ID、对话和工程分工。已从设计电脑验证旧入口与新路径指向同一仓库。侧栏可能暂存旧名称。
-- 32 组素材与清单相符。DesignCraft 21 处、IDML 20 处文件引用已改指 RTX，并逐项确认目标存在。PDF 和相对视频目标保留。设计电脑运行检查脚本通过，包含通过共享路径在作品集目录读写和清除临时文件。MRTX 上的实际应用会话、排版效果和写权限仍须由该机实测。
+- 32 组素材与清单相符。DesignCraft 21 处、IDML 20 处文件引用已改指 RTX，并逐项确认目标存在。PDF 和相对视频目标保留。设计电脑运行检查脚本通过，包含通过共享路径在作品集目录读写和清除临时文件。随后 MRTX 完成了上方所列实测。原 IDML 的外链在 DesignCraft 导入时失效，现已另存 RTX 兼容副本。
 - 迁移前设计提交为 `1498a48`，素材归档为 `7e0c0e1`，Unity 地址变更为 `32d0b39`。2026-12-25 已推送并核对设计仓库至 `7cdbbf2`、Unity 仓库至 `32d0b39`。原始素材、旧日志与历史快照可能记录迁移前地址，先用本页定位。
 - **2026-12-25 回退原件已移至 HAOXI-RTX**。如需恢复，请打开 `\\HAOXI-RTX\d\GameDev_Design_Archive\_Backups\TheLanternKeeper2D_Design\Original_from_SURFACEP\TLK_rollback_20261224`。上一级备份区另有一份校验副本。两份各 5,779 个文件，均与迁移前 SHA-256 清单一致，位于同一块盘。设计电脑已移走回退原件。
 - 已从设计电脑通过 `SharedWorkFolder` 写入临时文件，在正式目录中读回核对后清除。`SharedWorkFolder` 是指向 RTX 的目录符号链接，删除其内部文件会影响共享原件。需要回退时先停止各端编辑，另存 RTX 新增内容和 Git 状态，核对差异后再切换入口。只修复断链时直接重新关联现有共享目录，勿用旧副本覆盖新成果。
