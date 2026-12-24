@@ -4,6 +4,8 @@
 
 # AGENTS.md — The Lantern Keeper（Unity Demo）
 
+跨机交接见设计目录的 `ForAgent/NETWORK_HANDOFF.md`。查阅 [Obsidian 项目索引](file://HAOXI-RTX/d/MyObsidian/NoteBookmark/TheLanternKeeper2D/Knowledge%20Base%20Index.md) 后，以共享任务回执和 `TechnicalArt/MENU_UNITY_PROGRESS.md` 为实施依据，供 Surface 的设计线程接续。
+
 ## 先读（按需，不要一次全读）
 1. `SharedWorkFolder/ForAgent/Design/handoff.md` — 项目速览、代码结构、约定
 2. `SharedWorkFolder/ForAgent/Design/DEMO_IMPLEMENTATION_PLAN.md` — 范围、机制、台词、实施清单（§7 打勾）

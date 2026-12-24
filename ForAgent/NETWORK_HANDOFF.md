@@ -14,6 +14,28 @@
 
 Unity 工程仍在 `\\HAOXI-RTX\UnityProject\TheLanternKeeper2D`。设计仓库与 Unity 仓库独立提交。旧任务中的 `SharedWorkFolder/...` 表示从新设计根目录开始的相对路径。保留课程资料、历史记录及原有网页地址。迁移没有改变游戏流程或验收状态。
 
+## 从 Obsidian、Unity 回到设计审阅 · 2026-12-25
+
+在 Obsidian 打开 `NoteBookmark`，从 `Knowledge Base Home → The Lantern Keeper 2D` 进入[项目索引](file://HAOXI-RTX/d/MyObsidian/NoteBookmark/TheLanternKeeper2D/Knowledge%20Base%20Index.md)和[当前交接](file://HAOXI-RTX/d/MyObsidian/NoteBookmark/TheLanternKeeper2D/The%20Lantern%20Keeper%202D%20Current%20Handoff.md)。知识库用于导航和提炼经验。要确认实施结果，回到下面的原始记录。
+
+| 工作环节 | 读取和回写 |
+|---|---|
+| Surface 设计端 | 先看[设计接续](../HOME_ART_RESUME.md)，再核对[任务回执](../CommandForAgentToInitialRun/README.md)、[实施进度](../TechnicalArt/MENU_UNITY_PROGRESS.md)和[Unity 工程交接](file://HAOXI-RTX/UnityProject/TheLanternKeeper2D/Docs/PROJECT_HANDOFF.md)。用户验收单独记录。 |
+| RTX Unity 端 | 从任务索引进入对应任务。完成后将提交号、实测环境、结果、证据路径与未验证项写回原任务和实施进度，同步 `Docs/PROJECT_HANDOFF.md`。 |
+| MRTX 作品集端 | 读取设计与实施记录，检查结果写回[作品集制作状态](PORTFOLIO_PRODUCTION_STATUS.md)。 |
+
+三台电脑各自保留 Codex 对话。RTX 写回后无需等 Surface 开机。回到本机原设计线程时，可直接要求“读取最新任务回执、实施进度和作品集状态，汇总上次审阅后的变化”。共享文件不会自动在另一个线程中发消息。
+
+如果旧线程显示 `W:` 或文件链接无法打开，直接复制下列路径到资源管理器。RTX 本机还可从 `D:\MyObsidian\NoteBookmark` 打开库。
+
+```text
+\\HAOXI-RTX\d\MyObsidian\NoteBookmark\TheLanternKeeper2D\Knowledge Base Index.md
+\\HAOXI-RTX\UnityProject\TheLanternKeeper2D\Docs\PROJECT_HANDOFF.md
+\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design\TechnicalArt\MENU_UNITY_PROGRESS.md
+```
+
+从任一工作站运行 `ForAgent\Check-ProjectLinks.ps1` 可只读核对上述文件与交叉链接。在 Surface 上通过旧目录运行时还会核对符号链接。写权限、排版软件及 Obsidian 界面需分开验证。
+
 ## 继续开发前
 
 1. 先读当前目录的 `AGENTS.md`。旧线程如果显示旧 UNC 地址，直接打开上面的新路径，重新载入项目。跨电脑请直接连 RTX，避免经设计电脑的兼容链接二次转发。

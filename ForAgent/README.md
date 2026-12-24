@@ -2,6 +2,8 @@
 
 **2026-12-24 共享位置更新**　`\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design`。请先核对[本机、Unity 与作品集电脑的接手方式](NETWORK_HANDOFF.md)。
 
+**2026-12-25 跨机审阅**　[Obsidian 项目索引](file://HAOXI-RTX/d/MyObsidian/NoteBookmark/TheLanternKeeper2D/Knowledge%20Base%20Index.md) · [Unity 工程交接](file://HAOXI-RTX/UnityProject/TheLanternKeeper2D/Docs/PROJECT_HANDOFF.md) · [工作站回执与进度](../TechnicalArt/MENU_UNITY_PROGRESS.md) · [作品集状态](PORTFOLIO_PRODUCTION_STATUS.md)。跨机连接失效时先查[网络交接](NETWORK_HANDOFF.md)。
+
 ## 最新验证 2026-12-07
 
 负责人在小米 10S 的 Chrome 上打开 Brotli 测试版，确认下载成功并能运行。记录范围为该设备的下载与启动，启动耗时、触屏操作和完整流程未记录。

@@ -1,5 +1,9 @@
 # Home 美术：本地对话接续
 
+## 2026-12-25 从工作站反馈接续
+
+在本机原线程核对[任务回执](CommandForAgentToInitialRun/README.md)、[Unity 进度](TechnicalArt/MENU_UNITY_PROGRESS.md)与[作品集状态](ForAgent/PORTFOLIO_PRODUCTION_STATUS.md)。[跨机入口](ForAgent/NETWORK_HANDOFF.md)可转到 Obsidian 和 Unity 项目交接，旧盘符失效时使用其中的共享路径。
+
 ## 2026-12-24 迁移后接续
 
 从 `\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design` 读写。旧入口已在本机重定向。详见[项目迁移记录](ForAgent/NETWORK_HANDOFF.md)。本轮只迁移文件、归档素材和更新链接，原有验收范围不变。
