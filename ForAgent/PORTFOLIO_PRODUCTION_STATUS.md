@@ -1,5 +1,27 @@
 # 守灯人作品集制作状态
 
+## 2026-12-25 · HAOXI-MRTX 迁移后实测
+
+**结论**　HAOXI-MRTX 已直接在 HAOXI-RTX 上读写作品集。DesignCraft 在共享目录另存临时副本、修改图层名、保存、关闭并重开后，修改仍在，5 页及图像链接正常。未关闭 HAOXI-SURFACEP，也未测试关机后冷启动 Codex。不能把直连成功等同于断机验收。
+
+**实测时间**　2026-12-25 01:10–01:22（HAOXI-MRTX 本机，UTC+08:00）。`Check-PortfolioShare.ps1` 于 01:10:58 通过。`Check-ProjectLinks.ps1` 于 01:19:13 通过，核对了 39 个文件链接、6 个 Wiki 链接与 22 条可读路径。
+
+| 路径 | 结果 |
+|---|---|
+| `\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design` | PASS，读取交接资料，临时文件新建、改写、读回、删除并确认清除。 |
+| `\\HAOXI-RTX\d\GameDev_Design_Archive\TheLanternKeeper2D_Design\ForDesignPortfolio` | PASS，同样完成读写清理及上述 DesignCraft 实测。 |
+| `\\HAOXI-RTX\UnityProject\TheLanternKeeper2D` | PASS，仅读取版本和交接资料，未尝试写入，未改游戏。 |
+
+**Codex 路径**　当前项目的三项数据库根目录均为 RTX。应用列出的两条项目对话保留相同项目关联，工作目录均为 RTX 作品集目录。本机另查到两个内部审查记录，目录也指向 RTX。未改会话和项目关联。旧版 JSON 项目缓存、最近文件、旧信任记录、两条对话的权限记录及本次会话额外写入根仍有 Surface 的 `Game_York\SharedWorkFolder`。旧快捷方式仍可能依赖 Surface。请从上述 RTX 路径进入。未直接改写权限、信任或会话数据库。Windows 沙箱启动报 `0x800705B7`，使用获准的本机进程完成检查，无法认定错误由旧路径导致。SMB 会话枚举权限不足，依据为实际 UNC 读写。Git 跨机所有者不同，仅对本次命令指定了该设计仓库。
+
+**文件与链接**
+
+- PASS　清单 32 组原件和 Links 副本的 SHA-256 全部匹配。5 个 TTF 可读取，5 份 OFL 齐备。DesignCraft 使用随包 Cinzel、EB Garamond 及本机 Courier New。8 个代码快照均非空。原生和 IDML 压缩包 CRC 及 JSON/XML 解析通过，未发现 Surface 素材路径。
+- PASS　PDF 19,792,500 字节，5 页 A3 横版，3 种字体均嵌入。5 个书签和 25 个页内跳转目标正确，1 个相对视频目标存在。逐页渲染检查 PDF 和两种原始源文件的 DesignCraft 预览，未见明显空白、缺图或文字截断。原生文件的 21 项图像记录均正常（20 项使用），25 个页链和视频链接在位。两种源文件在 DesignCraft 各有 128 个文本故事、0 溢出、0 缺字体，预检仅有 7 条印刷 RGB 警告。
+- PASS　MP4 与录像原件 SHA-256 一致，141,897,246 字节，184.033 秒，含 AVC 视频和 AAC 音轨。作品集 README 和后续交接内的本地目标可达，主站及 Brotli 试玩入口均返回 HTTP 200。未全片播放、测试阅读器唤起视频或重新试玩。
+- **修复**　原 IDML 的嵌入图可显示，但 DesignCraft 导入时丢失 UNC 前导斜杠，20 项外部路径均报 missing。另存 [RTX 链接兼容副本](../ForDesignPortfolio/Source/TheLanternKeeper_Portfolio_2026-11-15_v1/TheLanternKeeper_Portfolio_RTX-linked.idml)，仅调整 20 个 LinkResourceURI 的斜杠。逐项比对其余内容一致，重开 20/20 正常。原 PDF、原生文件和原 IDML 未覆盖。测试副本、临时渲染与本轮 InDesign 缓存已清除。
+- **FAIL / 未验证**　InDesign 2024 打开两份 IDML 均为 5 页、128 个故事、20 个嵌入图、0 溢出。兼容副本的 20 条图像路径均存在，但两份均报告 EB Garamond 不可用。两份 IDML 都不含交互超链接，不能替代原生文件或 PDF 的导航，未证实由迁移引起。未验证 InDesign 完全等版或再次导出。继续编辑优先使用原生文件。未做 Surface 关机实测、未改变安全设置、未推送。
+
 ## 2026-12-24 迁移检查
 
 设计电脑已核对 32 组原图与副本，更新 DesignCraft 的 21 处和 IDML 的 20 处引用。v1 PDF 与版面内容保留。MRTX 线程路径已更新，尚未在该机打开软件复核。详见[迁移记录与检查步骤](NETWORK_HANDOFF.md)。
